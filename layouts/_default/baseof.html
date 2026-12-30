@@ -21,11 +21,13 @@
     <script>
         (function () {
             var theme = null;
-            try { theme = localStorage.getItem('selectedTheme'); } catch (e) { /* storage blocked */ }
-            if (!theme) {
-                var cookie = document.cookie.match(/(?:^|; )theme=([^;]+)/);
-                theme = cookie && cookie[1];
-            }
+            try {
+                theme = localStorage.getItem('selectedTheme');
+                if (!theme) {
+                    var cookie = document.cookie.match(/(?:^|; )theme=([^;]+)/);
+                    theme = cookie && cookie[1];
+                }
+            } catch (e) { /* storage blocked: stay on the default theme */ }
             var known = [{{ range $i, $t := .Site.Params.themes }}{{ if $i }}, {{ end }}{{ $t.id }}{{ end }}];
             if (!theme || theme === 'default' || known.indexOf(theme) === -1) return;
 

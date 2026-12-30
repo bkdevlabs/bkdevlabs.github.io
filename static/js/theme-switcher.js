@@ -100,11 +100,11 @@ class ThemeSwitcher {
 
     storeTheme(theme) {
         try {
+            document.cookie = `theme=${theme}; path=/; max-age=${60 * 60 * 24 * 365}; SameSite=Lax`;
             localStorage.setItem('selectedTheme', theme);
         } catch (e) {
-            // Storage can be blocked; the cookie below still remembers the choice.
+            // Storage is blocked. The theme still applies, it just won't be remembered.
         }
-        document.cookie = `theme=${theme}; path=/; max-age=${60 * 60 * 24 * 365}; SameSite=Lax`;
     }
 }
 

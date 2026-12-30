@@ -20,13 +20,17 @@ screenshot:
 
 ## Why another diagram tool?
 
-We've been fans of draw.io for years, and we still are. But most of the diagrams we draw are small: a request going through three services, a decision we need to explain in a pull request. For those we wanted something that opens instantly, stays out of the way, and doesn't ask us to sign up first.
+We've been fans of [draw.io](https://www.drawio.com/) and [Excalidraw](https://excalidraw.com/) for years, and we still are. draw.io can draw almost anything. Excalidraw makes a rough idea look like it was meant to be rough. If you haven't tried them, you should.
 
-So flowchart.dev is mostly canvas. The controls float on top of it, and everything else is behind <kbd>⌘K</kbd>.
+But we kept writing our diagrams as [Mermaid](https://mermaid.js.org/), because it's text. It sits next to the code, and a change shows up in a pull request as a line you can read. The trouble starts when the layout is almost right and you'd like to move one box.
+
+We wanted to write a diagram like code and then fix it by hand, without giving up either one. That's why we built flowchart.dev.
 
 ## Code on one side, canvas on the other
 
-You can write a diagram as Mermaid or draw it by hand, and switch between the two whenever you like. Edit the code and the canvas follows. Drag a shape and the code follows. The colours and positions you've already set stay where you put them.
+Edit the Mermaid and the canvas follows. Drag a shape and the code follows. The colours and positions you've already set stay where you put them, and so do the comments and formatting in your code.
+
+The rest is mostly canvas. The controls float on top of it, and everything else is behind <kbd>⌘K</kbd>.
 
 ## What it does
 

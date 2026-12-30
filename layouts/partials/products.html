@@ -8,7 +8,7 @@
         <h2 id="{{ .File.ContentBaseName }}"><a class="flagship-title" href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
         <p>{{ .Description }}</p>
         <div class="button-row">
-            <a href="{{ .Params.product_link }}" class="project-link">Open {{ .Title }}</a>
+            <a href="{{ .Params.product_link }}" class="project-link" target="_blank" rel="noopener">Open {{ .Title }}</a>
             <a href="{{ .RelPermalink }}" class="project-link secondary">How it works</a>
         </div>
     </div>

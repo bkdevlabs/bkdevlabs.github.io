@@ -351,51 +351,49 @@ h2 {
 }
 
 /* =========================
-   Work/Case Studies Section
+   Selected Work
    ========================= */
 .work-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
-    gap: var(--spacing-xxxl);
+    gap: var(--spacing-xl);
 }
 
 .work-item {
+    position: relative;
     border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
     padding: var(--spacing-xxl);
-    transition: all 0.3s ease;
-    cursor: pointer;
+    transition: transform 0.3s ease;
     background-color: var(--bg-color);
 }
 
 .work-item:hover {
-    transform: translateY(-5px);
-    box-shadow: var(--shadow-lg);
-}
-
-.work-item h3 {
-    font-size: var(--font-size-xl);
-    margin-bottom: var(--spacing-xl);
-    color: var(--primary-color);
-    font-weight: var(--font-weight-normal);
+    transform: translateY(-3px);
 }
 
 .work-item p {
     color: var(--accent-color);
-    margin-bottom: var(--spacing-xl);
 }
 
-.work-tags {
-    display: flex;
-    gap: var(--spacing-sm);
-    flex-wrap: wrap;
+.single-content .work-list {
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid var(--border-color);
 }
 
-.tag {
-    font-size: var(--font-size-xs);
-    padding: var(--spacing-xs) var(--spacing-md);
-    background-color: var(--light-gray);
-    border-radius: var(--radius-pill);
-    color: var(--secondary-color);
+.work-list li {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: var(--spacing-xs) var(--spacing-xl);
+    margin: 0;
+    padding: var(--spacing-lg) 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.work-list span {
+    color: var(--accent-color);
+    font-size: var(--font-size-base);
 }
 
 /* =========================
@@ -580,7 +578,7 @@ h2 {
 .work-item h2 {
     font-size: var(--font-size-xl);
     font-weight: var(--font-weight-normal);
-    margin-bottom: var(--spacing-lg);
+    margin-bottom: var(--spacing-sm);
 }
 
 .blog-post h3 a,
@@ -646,11 +644,26 @@ h2 {
 }
 
 .single-content {
-    max-width: 900px;
+    max-width: 780px;
     margin: 0 auto;
     padding: 0 var(--spacing-xl) var(--spacing-section);
     font-size: var(--font-size-md);
     line-height: 1.8;
+}
+
+.single-content a:not(.back-link) {
+    color: var(--primary-color);
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 1px;
+}
+
+.single-content a:not(.back-link):hover {
+    text-decoration-thickness: 2px;
+}
+
+.single-content strong {
+    font-weight: var(--font-weight-bold);
+    color: var(--primary-color);
 }
 
 .single-content p {

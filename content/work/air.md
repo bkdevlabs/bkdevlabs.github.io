@@ -1,10 +1,11 @@
 ---
-title: "American Institute for Research"
+title: "American Institutes for Research"
 date: 2022-02-28T17:00:00-05:00
 draft: false
 featured: true
 description: "Led the migration and modernization of 12 complex, content-heavy web platforms for the American Institutes for Research (AIR)."
-client: "American Institutes for Research (AIR)"
+client: "American Institutes for Research"
+short_description: "Two years leading the migration of 12 research platforms from Drupal 7 to a modern stack."
 duration: "2 years"
 role: "Enterprise Drupal & Solutions Lead"
 capabilities: ["Enterprise Migrations", "Decoupled Architecture", "Platform Modernization", "Custom Module Development"]
@@ -12,10 +13,7 @@ project_link: "https://www.air.org/"
 categories: ["Web Engineering", "Enterprise Architecture"]
 ---
 
-## American Institute for Research (AIR) 
-
-
-Enterprise-level digital transformation requires a careful balance between preserving decades of high-value data and adopting modern web architectures. Over a two-year engagement, We led the technical execution to migrate, consolidate, and modernize approximately 12 content-heavy web platforms for the American Institutes for Research (AIR), moving them from legacy systems to a highly resilient, modern infrastructure.
+Enterprise-level digital transformation requires a careful balance between preserving decades of high-value data and adopting modern web architectures. Over a two-year engagement, we led the technical execution to migrate, consolidate, and modernize approximately 12 content-heavy web platforms for the American Institutes for Research (AIR), moving them from legacy systems to a highly resilient, modern infrastructure.
 
 ### The Objective
 

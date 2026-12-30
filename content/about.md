@@ -1,58 +1,42 @@
 ---
-title: "About BKDevLabs"
+title: "About"
 date: 2025-06-08T10:00:00-05:00
 draft: false
+summary: "A small product agency with a long list of ideas and a habit of actually building some of them."
+description: "BKDevLabs is a small product agency run by Bargav Kondapu, building developer tools, tutorials and experiments for the web."
 ---
 
-## Crafting Digital Excellence
+Most agencies build what other people ask for. We mostly build what we can't stop thinking about.
 
-BKDevLabs is a boutique web development agency founded on the belief that great software is built with passion, precision, and purpose. We specialize in creating custom web solutions that not only meet technical requirements but exceed user expectations.
+It usually starts with something small. A diagram that took longer to draw than the feature it described. A tutorial that skipped the one step that mattered. We complain about it for a while, then one evening somebody opens an editor.
 
-## Our Story
+That's how [flowchart.dev](/products/flowchartdev/) came about, and it's how the rest of [the list](/products/) is coming along too.
 
-Born from a desire to bridge the gap between technical excellence and business needs, BKDevLabs was established to provide thoughtful, tailored web development services. We recognized that many businesses struggle to find developers who truly understand their vision and can translate it into elegant, functional code.
+## What we're after
 
-With years of experience across various industries and technologies, We've learned that the best solutions come from deep understanding, clear communication, and meticulous attention to detail.
+We want to make tools that feel obvious once you've used them. They should open fast, do one job, and not ask for your email address before showing you anything.
 
-## What Sets Us Apart
+We also care about explaining things well. A good tutorial can save thousands of people the same lost afternoon, so we treat writing as part of the work and publish it on [the blog](/blog/).
 
-### Personal Attention
-Every project receives my full focus and dedication. You're not just another ticket in a queue – you're a partner in creating something exceptional.
+And we want to leave room to play. The web can do a lot more than most of us ask of it, and the quickest way to find out what is to make something slightly silly with it. Expect helper tools, experiments and a few little games.
 
-### Technical Excellence
-Clean code isn't just a buzzword for us. It's a commitment to building maintainable, scalable solutions that grow with your business.
+## How we work
 
-### Transparent Communication
-No technical jargon or hidden complexities. I believe in clear, honest communication throughout the development process.
+- **Build it small, then use it.** If we stop reaching for it ourselves, that tells us more than any survey would.
+- **Say what's finished and what isn't.** A product here is either live or in the works, and it's labelled that way.
+- **Use AI, and check its work.** It's a fast junior developer with no fear of being wrong. We've [written about that](/blog/thoughts-on-ai-assisted-coding/).
+- **Keep it light.** Fewer dependencies, fewer settings, fewer meetings.
 
-### Modern Approach
-Leveraging the latest technologies and best practices to ensure your project is built for today and ready for tomorrow.
+## Who's behind it
 
-## Our Process
+I'm Bargav Kondapu, a developer. BKDevLabs is where I put the ideas that don't fit inside a day job. I also write at [bargavkondapu.com](https://bargavkondapu.com/).
 
-### 1. Discovery
-We start by understanding your business, your users, and your goals. This foundation ensures we build the right solution.
+Before any of these products, there was a lot of work on other people's: large content platforms, migrations, front ends, and once a restaurant's entire launch. I still take on a project now and then when the problem is interesting. It keeps me honest about what teams really need, and that finds its way back into the products.
 
-### 2. Design & Planning
-Creating a roadmap that balances functionality, aesthetics, and technical requirements.
+A couple of those projects:
 
-### 3. Development
-Building your solution with clean, tested code and regular progress updates.
+{{< selected-work >}}
 
-### 4. Launch & Support
-Ensuring a smooth deployment and providing ongoing support as your business grows.
+## Say hello
 
-## Technologies We Love
-
-We choose the right tool for each job, but here are some of our favorites:
-
-- **Frontend**: React, Vue.js, Next.js, TypeScript
-- **Backend**: Drupal, PHP, Node.js, MongoDB
-- **Cloud**: AWS, Acquia, Vercel, Cloudflare
-- **Tools**: Docker, Git, CI/CD pipelines
-
-## Let's Build Together
-
-Whether you're a startup looking to build your first product or an established business needing to modernize your web presence, BKDevLabs is here to help turn your vision into reality.
-
-Ready to start your next project? [Get in touch](email: bhar1red@gmail.com) and let's discuss how we can work together.
+If you've found a bug, have an idea, or want to argue about arrowheads, write to [bhar1red@gmail.com](mailto:bhar1red@gmail.com). A person will read it.

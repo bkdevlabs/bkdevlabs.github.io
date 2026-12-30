@@ -1,56 +1,26 @@
-
 {{ define "main" }}
 <article>
     <div class="single-header">
         <h1>{{ .Title }}</h1>
-        <p class="project-description">{{ .Params.description }}</p>
-        
+        <p class="single-summary">{{ .Params.description }}</p>
+
         <div class="single-meta">
-            {{ if .Params.client }}
-            <div>
-                <strong>Client:</strong> {{ .Params.client }}
-            </div>
-            {{ end }}
-            {{ if .Params.date }}
-            <div>
-                <strong>Completed:</strong> {{ .Date.Format "January 2006" }}
-            </div>
-            {{ end }}
-            {{ if .Params.duration }}
-            <div>
-                <strong>Duration:</strong> {{ .Params.duration }}
-            </div>
-            {{ end }}
+            {{ with .Params.role }}<div><strong>Role:</strong> {{ . }}</div>{{ end }}
+            <div><strong>Completed:</strong> {{ .Date.Format "January 2006" }}</div>
+            {{ with .Params.duration }}<div><strong>Duration:</strong> {{ . }}</div>{{ end }}
         </div>
 
-        {{ if .Params.technologies }}
-        <div class="tech-grid">
-            {{ range .Params.technologies }}
-            <span class="tech-tag">{{ . }}</span>
-            {{ end }}
+        {{ with or .Params.project_link .Params.product_link }}
+        <div class="project-links">
+            <a href="{{ . }}" class="project-link secondary" target="_blank" rel="noopener">Visit website</a>
         </div>
         {{ end }}
-
-        {{ $productionLink := or .Params.project_link .Params.production_link .Params.product_link .Params.project_url (index .Params "project-url") }}
-        <div class="project-links">
-            {{ if $productionLink }}
-            <a href="{{ $productionLink }}" class="project-link" target="_blank" rel="noopener">
-                View Website
-            </a>
-            {{ end }}
-            {{ if .Params.github_link }}
-            <a href="{{ .Params.github_link }}" class="project-link secondary" target="_blank" rel="noopener">
-                View on GitHub
-            </a>
-            {{ end }}
-        </div>
     </div>
 
     <div class="single-content">
         {{ .Content }}
-        
-        <div style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border-color);">
-            <a href="/work/" class="back-link">← Back to Our Work</a>
+        <div class="single-footer">
+            <a href="{{ "/about/" | relURL }}" class="back-link">← About BKDevLabs</a>
         </div>
     </div>
 </article>

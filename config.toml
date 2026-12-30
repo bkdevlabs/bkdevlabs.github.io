@@ -60,19 +60,24 @@ disableKinds = ["taxonomy", "term"]
 
   # Footer links
   [[menu.footer]]
+    name = "RSS"
+    url = "/blog/index.xml"
+    weight = 1
+
+  [[menu.footer]]
     name = "Advisory"
     url = "/about/#advisory"
-    weight = 1
+    weight = 2
 
   [[menu.footer]]
     name = "Privacy"
     url = "/privacy/"
-    weight = 2
+    weight = 3
 
   [[menu.footer]]
     name = "Terms"
     url = "/terms/"
-    weight = 3
+    weight = 4
 
 # /llms.txt: a plain summary of the site for AI assistants (layouts/index.llms.txt)
 [outputFormats.llms]

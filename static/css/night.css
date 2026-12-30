@@ -10,6 +10,7 @@
     --bg-color: rgba(26, 27, 58, 0.95);
     --light-gray: rgba(44, 44, 84, 0.8);
     --border-color: rgba(100, 100, 120, 0.3);
+    --on-primary-color: #1b1b3a;
     
     /* Night Environment Colors - More Classy and Muted */
     --night-deep-blue: #0A0B1E;

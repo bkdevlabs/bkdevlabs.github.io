@@ -11,6 +11,11 @@
     --light-gray: rgba(44, 44, 84, 0.8);
     --border-color: rgba(100, 100, 120, 0.3);
     --live-color: #6fdc8c;
+    --code-comment: #a3a3bd;
+    --code-keyword: #f2a6cf;
+    --code-string: #9be0ae;
+    --code-number: #f5c08a;
+    --code-name: #a9c7ff;
     --on-primary-color: #1b1b3a;
     
     /* Night Environment Colors - More Classy and Muted */
@@ -65,7 +70,7 @@
     --text-primary-night: rgba(245, 245, 245, 0.95);
     --text-secondary-night: rgba(200, 200, 220, 0.9);
     --text-accent-night: rgba(180, 180, 200, 0.8);
-    --text-muted-night: rgba(160, 160, 180, 0.7);
+    --text-muted-night: rgba(180, 180, 200, 0.85);
     
     /* Size Variables */
     --moon-size: 85px;

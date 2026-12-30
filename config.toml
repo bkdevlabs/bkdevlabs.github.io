@@ -59,3 +59,6 @@ disableKinds = ["taxonomy", "term"]
 
 [markup.goldmark.renderer]
   unsafe = true  # lets posts use small bits of HTML such as <kbd>
+
+[markup.highlight]
+  noClasses = false  # code colours come from the --code-* variables in css

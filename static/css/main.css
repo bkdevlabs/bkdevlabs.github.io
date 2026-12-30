@@ -12,7 +12,17 @@
     --live-color: #1a7f37;      /* dot next to a live product */
     --on-primary-color: #fff;   /* text on a primary-color background */
 
+    /* Code blocks */
+    --code-bg: var(--light-gray);
+    --code-text: var(--secondary-color);
+    --code-comment: #6a6a6a;
+    --code-keyword: #9a2f6a;
+    --code-string: #1a6e3c;
+    --code-number: #9a4a00;
+    --code-name: #1f4fa3;
+
     /* Typography */
+    --font-family-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     --font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
     --font-size-xs: 0.875rem;   /* 14px */
     --font-size-sm: 0.95rem;    /* 15.2px */
@@ -131,8 +141,8 @@ nav.scrolled {
    Search Box
    ========================= */
 .search-container {
-    max-width: 600px;
-    margin: 0 auto var(--spacing-xxxl);
+    max-width: 780px;
+    margin: 0 auto var(--spacing-xl);
 }
 
 .search-input {
@@ -147,12 +157,15 @@ nav.scrolled {
 }
 
 .search-input:focus {
-    outline: none;
     border-color: var(--primary-color);
 }
 
 .search-input::placeholder {
     color: var(--accent-color);
+}
+
+[hidden] {
+    display: none !important;
 }
 
 .no-results {
@@ -536,7 +549,7 @@ h2 {
 
 .blog-post h3 {
     font-size: var(--font-size-xl);
-    margin-bottom: var(--spacing-xl);
+    margin-bottom: var(--spacing-sm);
     color: var(--primary-color);
     font-weight: var(--font-weight-normal);
 }
@@ -563,17 +576,28 @@ h2 {
     opacity: 0.7;
 }
 
+.blog-list {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
 .blog-list-item {
     border-bottom: 1px solid var(--border-color);
     padding: var(--spacing-xxl);
     transition: background 0.3s;
 }
 
-
-/* Optional: Add a subtle box-shadow for more separation */
-.blog-list-item {
-    box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+.blog-list-item h2 {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-normal);
+    margin-bottom: var(--spacing-sm);
 }
+
+.blog-list-item .blog-meta,
+.blog-post .blog-meta {
+    margin-bottom: var(--spacing-md);
+}
+
 
 .work-item h2 {
     font-size: var(--font-size-xl);
@@ -710,6 +734,95 @@ h2 {
     padding-top: var(--spacing-xxl);
     border-top: 1px solid var(--border-color);
 }
+
+/* =========================
+   Writing: quotes, tables, images, code
+   ========================= */
+.single-content blockquote {
+    margin: var(--spacing-xxl) 0;
+    padding-left: var(--spacing-xl);
+    border-left: 2px solid var(--primary-color);
+    font-size: var(--font-size-lg);
+    color: var(--primary-color);
+}
+
+.single-content img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: var(--spacing-xxl) auto;
+    border-radius: var(--radius-md);
+}
+
+.single-content hr {
+    margin: var(--spacing-xxxl) 0;
+    border: 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.single-content table {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    overflow-x: auto;
+    margin-bottom: var(--spacing-xl);
+    border-collapse: collapse;
+    font-size: var(--font-size-base);
+}
+
+.single-content th,
+.single-content td {
+    padding: var(--spacing-md) var(--spacing-xxl) var(--spacing-md) 0;
+    border-bottom: 1px solid var(--border-color);
+    text-align: left;
+}
+
+.single-content th {
+    font-weight: var(--font-weight-medium);
+    color: var(--primary-color);
+}
+
+code,
+pre,
+kbd {
+    font-family: var(--font-family-mono);
+    font-size: 0.9em;
+}
+
+.single-content :not(pre) > code,
+.single-content kbd {
+    padding: 0.15em 0.4em;
+    border-radius: var(--radius-sm);
+    background-color: var(--code-bg);
+    color: var(--code-text);
+}
+
+.single-content kbd {
+    border: 1px solid var(--border-color);
+    white-space: nowrap;
+}
+
+.single-content pre {
+    margin: var(--spacing-xl) 0 var(--spacing-xxl);
+    padding: var(--spacing-xl);
+    overflow-x: auto;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background-color: var(--code-bg);
+    color: var(--code-text);
+    line-height: 1.6;
+}
+
+.single-content pre code {
+    font-size: 1em;
+}
+
+/* Syntax highlighting (class names come from Hugo's highlighter) */
+.chroma :is(.c, .c1, .cm, .ch, .cs) { color: var(--code-comment); font-style: italic; }
+.chroma :is(.k, .kd, .kn, .kr, .kt, .kc, .cp, .nt) { color: var(--code-keyword); }
+.chroma :is(.s, .s1, .s2, .sb, .sd, .se, .sr, .ss) { color: var(--code-string); }
+.chroma :is(.m, .mi, .mf, .mh, .mb) { color: var(--code-number); }
+.chroma :is(.nf, .fm, .nc, .na, .nx.nf) { color: var(--code-name); }
 
 .project-links {
     display: flex;

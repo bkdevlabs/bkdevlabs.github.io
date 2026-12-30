@@ -17,4 +17,4 @@ Most product tours are dismissed before the second bubble. They start at the wro
 
 WalkthroughJS will live at walkthroughjs.com. It's a library for developers who want to guide someone through an interface without handing the job to a heavy third-party script. You describe the steps, it handles the pointing.
 
-We're keeping it small on purpose. A tour shouldn't weigh more than the page it explains.
+I'm keeping it small on purpose. A tour shouldn't weigh more than the page it explains.

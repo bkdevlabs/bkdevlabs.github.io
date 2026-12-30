@@ -51,13 +51,13 @@ PNG and SVG exports can carry the editable diagram inside them. Drop one back on
 
 ## Quick answers
 
-**Is flowchart.dev free?** Yes. There's no account and no paid tier.
+**Is flowchart.dev free?** Yes, and you don't need an account.
 
 **Does it upload my diagrams?** No. They're saved in your browser, and share links carry the diagram inside the URL.
 
-**Can it open draw.io files?** Yes, `.drawio` and `.xml` files open as editable shapes. Only the first page is imported.
+**Can it open draw.io files?** Yes, `.drawio` and `.xml` files open as editable shapes. Only the first page is imported. If you just need the code, use the [draw.io to Mermaid converter](https://flowchart.dev/drawio-to-mermaid/).
 
-**Does it work with Mermaid?** Yes, for `flowchart` and `graph` diagrams. Paste the code in and edit the result by hand.
+**Does it work with Mermaid?** Yes, for `flowchart` and `graph` diagrams. Paste the code in and edit the result by hand, or go straight from [Mermaid to PNG or SVG](https://flowchart.dev/mermaid-to-png/).
 
 ## Under the hood
 

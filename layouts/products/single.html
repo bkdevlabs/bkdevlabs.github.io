@@ -26,7 +26,6 @@
         {{ if not .Params.live }}
         <div class="project-links">
             {{ partial "notify-link.html" (dict "page" . "class" "project-link") }}
-            <a href="{{ .Site.Params.github }}" class="project-link secondary" target="_blank" rel="noopener">Follow on GitHub</a>
         </div>
         {{ end }}
     </div>

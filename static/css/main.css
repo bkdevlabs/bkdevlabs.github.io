@@ -353,27 +353,6 @@ h2 {
 }
 
 /* =========================
-   What We Make
-   ========================= */
-.about-values {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
-    gap: var(--spacing-xxxl);
-    margin-top: var(--spacing-xxl);
-}
-
-.value-item h3 {
-    font-size: var(--font-size-lg);
-    font-weight: var(--font-weight-medium);
-    color: var(--primary-color);
-    margin-bottom: var(--spacing-md);
-}
-
-.value-item p {
-    color: var(--accent-color);
-}
-
-/* =========================
    Selected Work
    ========================= */
 .work-grid {
@@ -547,16 +526,6 @@ h2 {
 .product-card .read-more {
     position: relative;
     z-index: 1;
-}
-
-.bench-follow {
-    margin-top: var(--spacing-xl);
-    color: var(--accent-color);
-}
-
-.bench-follow a {
-    color: var(--primary-color);
-    text-underline-offset: 0.2em;
 }
 
 /* =========================
@@ -785,6 +754,10 @@ h2 {
 }
 
 .single-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--spacing-md) var(--spacing-xxl);
     margin-top: 4rem;
     padding-top: var(--spacing-xxl);
     border-top: 1px solid var(--border-color);

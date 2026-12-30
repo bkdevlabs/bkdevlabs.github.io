@@ -13,7 +13,7 @@ project_link: "https://www.air.org/"
 categories: ["Web Engineering", "Enterprise Architecture"]
 ---
 
-Enterprise-level digital transformation requires a careful balance between preserving decades of high-value data and adopting modern web architectures. Over a two-year engagement, we led the technical execution to migrate, consolidate, and modernize approximately 12 content-heavy web platforms for the American Institutes for Research (AIR), moving them from legacy systems to a highly resilient, modern infrastructure.
+Enterprise-level digital transformation requires a careful balance between preserving decades of high-value data and adopting modern web architectures. Over a two-year engagement, I led the technical execution to migrate, consolidate, and modernize approximately 12 content-heavy web platforms for the American Institutes for Research (AIR), moving them from legacy systems to a highly resilient, modern infrastructure.
 
 ### The Objective
 
@@ -33,7 +33,7 @@ Migrating a single site is straightforward; orchestrating a coordinated migratio
 
 To future-proof AIR's most complex interactive tools, I shifted their legacy, monolithic setups toward a modern, decoupled (headless) engineering pattern.
 
-**Decoupled Infrastructure**: Re-engineered legacy web applications by separating the backend data layer from the user interface. We utilized Drupal strictly as a robust Content Management Service (CMS) engine to deliver clean data via structured APIs.
+**Decoupled Infrastructure**: Re-engineered legacy web applications by separating the backend data layer from the user interface. I used Drupal strictly as a robust Content Management Service (CMS) engine to deliver clean data via structured APIs.
 
 **Modern Frontend Execution**: Rebuilt the client-facing user interfaces using Vue.js, delivering an incredibly fast, dynamic, and seamless user experience that eliminated slow, traditional server-side page reloads.
 

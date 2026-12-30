@@ -1,18 +1,18 @@
 baseURL = "https://bkdevlabs.com/"
 locale = "en-us"
-title = "BKDevLabs | Developer tools, tutorials and web experiments"
+title = "BKDevLabs | Independent product studio for developer tools"
 
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 
 [params]
-  description = "BKDevLabs is an independent product agency. We build focused tools for web developers, starting with flowchart.dev, and write tutorials about what we learn."
+  description = "BKDevLabs is an independent product studio, founded and run by Bargav Kondapu. It makes focused tools for web developers, starting with flowchart.dev."
   author = "BKDevLabs"
   legalName = "BKDevLabs LLC"
   founder = "Bargav Kondapu"
   founderUrl = "https://bargavkondapu.com/"
   shareImage = "assets/images/share.png"
-  shareImageAlt = "BKDevLabs: we build the tools we kept wishing for, next to a small flowchart"
+  shareImageAlt = "BKDevLabs: I build the tools I kept wishing for, next to a small flowchart"
   email = "bhar1red@gmail.com"
   github = "https://github.com/bkdevlabs"
 

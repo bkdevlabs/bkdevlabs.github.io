@@ -1,36 +1,32 @@
 ---
 title: "About"
-seo_title: "About Bargav Kondapu and the agency"
+seo_title: "About Bargav Kondapu and the studio"
 date: 2025-06-08T10:00:00-05:00
 draft: false
-summary: "A small product agency with a long list of ideas and a habit of actually building some of them."
-description: "BKDevLabs is run by Bargav Kondapu. It builds developer tools and tutorials, and takes on selected architecture and engineering advisory work."
+summary: "An independent product studio, founded and run by Bargav Kondapu."
+description: "BKDevLabs is an independent product studio, founded and run by Bargav Kondapu. It builds developer tools, and takes on selected architecture and engineering advisory work."
 ---
 
-Most agencies build what other people ask for. We mostly build what we can't stop thinking about.
+I'm Bargav Kondapu, a developer. BKDevLabs is where I build the things I can't stop thinking about.
 
-It usually starts with something small. A diagram that took longer to draw than the feature it described. A tutorial that skipped the one step that mattered. We complain about it for a while, then one evening somebody opens an editor.
+It usually starts with something small. A diagram that took longer to draw than the feature it described. A log file with the answer in it somewhere. I complain about it for a while, then one evening I open an editor.
 
 That's how [flowchart.dev](/products/flowchartdev/) came about, and it's how the rest of [the list](/products/) is coming along too.
 
-## What we're after
+## What I'm after
 
-We want to make tools that feel obvious once you've used them. They should open fast, do one job, and not ask for your email address before showing you anything.
+I want to make tools that feel obvious once you've used them. They should open fast, do one job, and not ask for your email address before showing you anything.
 
-We also care about explaining things well. A good tutorial can save thousands of people the same lost afternoon, so we treat writing as part of the work and publish it on [the blog](/blog/).
+Being one person helps with that. There's nobody to add a feature because a meeting asked for it, and nobody to hide behind when something breaks.
 
-And we want to leave room to play. The web can do a lot more than most of us ask of it, and the quickest way to find out what is to make something slightly silly with it. Expect helper tools, experiments and a few little games.
+## How I work
 
-## How we work
-
-- **Build it small, then use it.** If we stop reaching for it ourselves, that tells us more than any survey would.
+- **Build it small, then use it.** If I stop reaching for it myself, that tells me more than any survey would.
 - **Say what's finished and what isn't.** A product here is either live or in the works, and it's labelled that way.
-- **Use AI, and check its work.** It's a fast junior developer with no fear of being wrong. We've [written about that](/blog/thoughts-on-ai-assisted-coding/).
+- **Use AI, and check its work.** It's a fast junior developer with no fear of being wrong. I've [written about that](/blog/thoughts-on-ai-assisted-coding/).
 - **Keep it light.** Fewer dependencies, fewer settings, fewer meetings.
 
-## Who's behind it
-
-I'm Bargav Kondapu, a developer. BKDevLabs is where I put the ideas that don't fit inside a day job. I also write at [bargavkondapu.com](https://bargavkondapu.com/).
+## Before this
 
 Before any of these products, there was a lot of work on other people's: large content platforms, migrations, front ends, and once a restaurant's entire launch. It taught me what teams really need, and that finds its way into the products.
 
@@ -38,8 +34,8 @@ A couple of those projects:
 
 {{< selected-work >}}
 
-<span id="advisory"></span>BKDevLabs also takes on selected architecture and engineering advisory work. If that's what you need, [tell me about it](mailto:bhar1red@gmail.com?subject=Advisory).
+<span id="advisory"></span>I also take on selected architecture and engineering advisory work through BKDevLabs. If that's what you need, [tell me about it](mailto:bhar1red@gmail.com?subject=Advisory).
 
 ## Say hello
 
-If you've found a bug, have an idea, or want to argue about arrowheads, write to [bhar1red@gmail.com](mailto:bhar1red@gmail.com). A person will read it.
+If you've found a bug, have an idea, or want to argue about arrowheads, write to [bhar1red@gmail.com](mailto:bhar1red@gmail.com). I read everything. I also write at [bargavkondapu.com](https://bargavkondapu.com/).

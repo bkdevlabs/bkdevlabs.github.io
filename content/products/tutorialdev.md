@@ -17,6 +17,6 @@ Reading about code and writing it are different activities, and most tutorials o
 
 ## Where it's headed
 
-tutorial.dev is where we'd like to put them back together. Write a lesson, publish it, and let people run each step in place.
+tutorial.dev is where I'd like to put them back together. Write a lesson, publish it, and let people run each step in place.
 
-We plan to be its first authors. The tutorials we write for this site will be the test: if the tool annoys us, it isn't finished.
+I plan to be its first author, and that will be the test: if the tool annoys me while I'm writing with it, it isn't finished.

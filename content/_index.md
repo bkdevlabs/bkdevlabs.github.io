@@ -1,19 +1,13 @@
 ---
 title: "Home"
-hero_title: "We build the tools we kept wishing for."
-hero_subtitle: "BKDevLabs is a small product agency that works on its own ideas. We make things for people who build the web, then write down what we learned."
+hero_title: "I build the tools I kept wishing for."
+hero_subtitle: "BKDevLabs is an independent product studio, founded and run by Bargav Kondapu. It makes focused tools for people who build the web."
 
-making_title: "What we spend our time on"
-making:
-  - title: "Products"
-    description: "Focused tools that do one job properly. We use them ourselves, so when something's clumsy we're the first to be irritated by it."
-  - title: "Tutorials"
-    description: "The explanation we were looking for when we got stuck. Real code, the wrong turns included, and no ten-paragraph warm-up."
-  - title: "Experiments"
-    description: "New browser features, odd ideas, small helpers and little games. Some will grow into products. Some will just be fun for a weekend."
+founder_title: "One person, start to finish"
+founder_text: "I'm Bargav. I come up with the products here, build them, and use them in my own work. When you write in, the person who answers is the person who wrote the code."
 
-blog_intro: "Notes from the bench: what we tried, what worked, what we'd do differently."
+blog_intro: "Notes and opinions from building software."
 
 closing_title: "Got a problem that keeps bugging you?"
-closing_text: "That's how all of these started. Tell us about it, or tell us what's broken in something we made. Both are useful."
+closing_text: "That's how all of these started. Tell me about it, or tell me what's broken in something I made. Both are useful."
 ---

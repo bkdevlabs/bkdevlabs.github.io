@@ -15,17 +15,11 @@
     <!-- Products: the live one first, then the bench -->
     {{ partial "products.html" . }}
 
-    <!-- What we make -->
-    <section id="making">
-        <h2>{{ .Params.making_title }}</h2>
-        <div class="about-values">
-            {{ range .Params.making }}
-            <div class="value-item">
-                <h3>{{ .title }}</h3>
-                <p>{{ .description }}</p>
-            </div>
-            {{ end }}
-        </div>
+    <!-- Founder -->
+    <section id="founder">
+        <h2>{{ .Params.founder_title }}</h2>
+        <p class="section-intro">{{ .Params.founder_text }}</p>
+        <a href="{{ "/about/" | relURL }}" class="read-more">More about me and BKDevLabs →</a>
     </section>
 
     <!-- Blog -->
@@ -48,6 +42,6 @@
     <section id="contact" class="closing">
         <h2>{{ .Params.closing_title }}</h2>
         <p class="section-intro">{{ .Params.closing_text }}</p>
-        <a href="mailto:{{ .Site.Params.email }}" class="project-link">Write to us</a>
+        <a href="mailto:{{ .Site.Params.email }}" class="project-link">Write to me</a>
     </section>
 {{ end }}

@@ -1,12 +1,18 @@
 baseURL = "https://bkdevlabs.com/"
 languageCode = "en-us"
-title = "BKDevLabs | Independent product agency"
+title = "BKDevLabs | Developer tools, tutorials and web experiments"
 
+enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 
 [params]
-  description = "BKDevLabs is a small product agency that builds its own ideas: tools for developers, tutorials worth finishing, and the occasional experiment."
+  description = "BKDevLabs is an independent product agency. We build focused tools for web developers, starting with flowchart.dev, and write tutorials about what we learn."
   author = "BKDevLabs"
+  legalName = "BKDevLabs LLC"
+  founder = "Bargav Kondapu"
+  founderUrl = "https://bargavkondapu.com/"
+  shareImage = "assets/images/share.png"
+  shareImageAlt = "BKDevLabs: we build the tools we kept wishing for, next to a small flowchart"
   email = "bhar1red@gmail.com"
   github = "https://github.com/bkdevlabs"
 
@@ -52,8 +58,31 @@ disableKinds = ["taxonomy", "term"]
     url = "/about/"
     weight = 3
 
+  # Footer links
+  [[menu.footer]]
+    name = "Advisory"
+    url = "/about/#advisory"
+    weight = 1
+
+  [[menu.footer]]
+    name = "Privacy"
+    url = "/privacy/"
+    weight = 2
+
+  [[menu.footer]]
+    name = "Terms"
+    url = "/terms/"
+    weight = 3
+
+# /llms.txt: a plain summary of the site for AI assistants (layouts/index.llms.txt)
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
 [outputs]
-  home = ["HTML"]
+  home = ["HTML", "llms"]
   page = ["HTML"]
   section = ["HTML"]
 

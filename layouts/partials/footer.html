@@ -1,10 +1,13 @@
 <footer>
     <div class="footer-content">
-        <p>&copy; {{ now.Year }} BKDevLabs</p>
+        <p>&copy; {{ now.Year }} {{ .Site.Params.legalName }}</p>
         <ul class="footer-links">
-            <li><a href="https://flowchart.dev/">flowchart.dev</a></li>
             <li><a href="{{ .Site.Params.github }}">GitHub</a></li>
             <li><a href="mailto:{{ .Site.Params.email }}">Email</a></li>
+            {{ range .Site.Menus.footer }}
+            <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>
+            {{ end }}
         </ul>
+        {{ partial "theme-switcher.html" . }}
     </div>
 </footer>

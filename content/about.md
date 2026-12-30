@@ -1,9 +1,10 @@
 ---
 title: "About"
+seo_title: "About Bargav Kondapu and the agency"
 date: 2025-06-08T10:00:00-05:00
 draft: false
 summary: "A small product agency with a long list of ideas and a habit of actually building some of them."
-description: "BKDevLabs is a small product agency run by Bargav Kondapu, building developer tools, tutorials and experiments for the web."
+description: "BKDevLabs is run by Bargav Kondapu. It builds developer tools and tutorials, and takes on selected architecture and engineering advisory work."
 ---
 
 Most agencies build what other people ask for. We mostly build what we can't stop thinking about.
@@ -31,11 +32,13 @@ And we want to leave room to play. The web can do a lot more than most of us ask
 
 I'm Bargav Kondapu, a developer. BKDevLabs is where I put the ideas that don't fit inside a day job. I also write at [bargavkondapu.com](https://bargavkondapu.com/).
 
-Before any of these products, there was a lot of work on other people's: large content platforms, migrations, front ends, and once a restaurant's entire launch. I still take on a project now and then when the problem is interesting. It keeps me honest about what teams really need, and that finds its way back into the products.
+Before any of these products, there was a lot of work on other people's: large content platforms, migrations, front ends, and once a restaurant's entire launch. It taught me what teams really need, and that finds its way into the products.
 
 A couple of those projects:
 
 {{< selected-work >}}
+
+<span id="advisory"></span>BKDevLabs also takes on selected architecture and engineering advisory work. If that's what you need, [tell me about it](mailto:bhar1red@gmail.com?subject=Advisory).
 
 ## Say hello
 

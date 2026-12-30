@@ -1,0 +1,21 @@
+# {{ .Site.Params.author }}
+
+> {{ .Site.Params.description }}
+
+{{ .Site.Params.author }} ({{ .Site.Params.legalName }}) is run by {{ .Site.Params.founder }}. It builds its own products and publishes tutorials. It also takes on selected architecture and engineering advisory work. To get in touch, see {{ "about/" | absURL }}#say-hello
+
+## Products
+{{ range (where .Site.RegularPages "Section" "products").ByWeight }}
+- [{{ .Title }}]({{ .Permalink }}): {{ .Params.status }}. {{ .Params.seo_description | default .Params.description }}{{ with .Params.product_link }} Use it at {{ . }}{{ end }}
+{{- end }}
+
+## Blog
+{{ range where .Site.RegularPages "Section" "blog" }}
+- [{{ .Title }}]({{ .Permalink }}): {{ .Params.summary | default .Summary | plainify }}
+{{- end }}
+
+## Company
+
+- [About]({{ "about/" | absURL }}): how the agency works, who runs it, and past client projects
+- [Privacy]({{ "privacy/" | absURL }})
+- [Terms]({{ "terms/" | absURL }})

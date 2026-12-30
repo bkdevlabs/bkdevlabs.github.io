@@ -3,42 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ block "title" . }}{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Params.author }}{{ end }}{{ end }}</title>
-    {{ $description := or .Params.summary .Params.description .Site.Params.description }}
-    <meta name="description" content="{{ $description }}">
-    <meta name="theme-color" content="#ffffff">
-    <meta property="og:site_name" content="{{ .Site.Params.author }}">
-    <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
-    <meta property="og:description" content="{{ $description }}">
-    <meta property="og:type" content="{{ if and .IsPage (eq .Section "blog") }}article{{ else }}website{{ end }}">
-    <meta property="og:url" content="{{ .Permalink }}">
-    {{ $canonicalURL := or (.Param "canonicalURL") (.Param "canonicalUrl") (.Param "canonicalurl") (.Param "canonical_url") .Permalink }}
-    <link rel="canonical" href="{{ $canonicalURL }}">
+    {{ if hugo.IsProduction }}
+    {{/* Only files from this site may load. Skipped by "hugo server", whose live reload needs a socket. */}}
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    {{ end }}
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    {{ partial "seo.html" . }}
     <link rel="icon" type="image/svg+xml" href="{{ "assets/favicon.svg" | relURL }}">
+    <link rel="icon" type="image/png" sizes="48x48" href="{{ "assets/favicon-48.png" | relURL }}">
+    {{ range .AlternativeOutputFormats }}
+    <link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ $.Site.Params.author }}">
+    {{ end }}
+    <link rel="apple-touch-icon" href="{{ "assets/apple-touch-icon.png" | relURL }}">
     <link rel="stylesheet" id="main-css" href="{{ "css/main.css" | relURL }}">
 
-    <!-- Apply the saved theme before first paint. theme-switcher.js takes over from here. -->
-    <script>
-        (function () {
-            var theme = null;
-            try {
-                theme = localStorage.getItem('selectedTheme');
-                if (!theme) {
-                    var cookie = document.cookie.match(/(?:^|; )theme=([^;]+)/);
-                    theme = cookie && cookie[1];
-                }
-            } catch (e) { /* storage blocked: stay on the default theme */ }
-            var known = [{{ range $i, $t := .Site.Params.themes }}{{ if $i }}, {{ end }}{{ $t.id }}{{ end }}];
-            if (!theme || theme === 'default' || known.indexOf(theme) === -1) return;
-
-            document.documentElement.classList.add('theme-' + theme);
-            var link = document.createElement('link');
-            link.rel = 'stylesheet';
-            link.href = document.getElementById('main-css').href.replace('main.css', theme + '.css');
-            link.setAttribute('data-theme', theme);
-            document.head.appendChild(link);
-        })();
-    </script>
+    <!-- Applies the saved theme before first paint, so it must not be deferred -->
+    <script src="{{ "js/theme-init.js" | relURL }}" data-themes="{{ range $i, $t := .Site.Params.themes }}{{ if $i }} {{ end }}{{ $t.id }}{{ end }}"></script>
 </head>
 <body>
     <!-- Scenery. Empty in the default theme; each theme paints its own. -->

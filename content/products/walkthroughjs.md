@@ -1,5 +1,6 @@
 ---
 title: "WalkthroughJS"
+seo_title: "WalkthroughJS: product tours in JS (coming soon)"
 date: 2025-06-05T10:00:00-05:00
 draft: false
 weight: 4

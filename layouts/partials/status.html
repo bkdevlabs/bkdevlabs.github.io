@@ -1,0 +1,3 @@
+{{- with .Params.status -}}
+<span class="status{{ if $.Params.live }} status-live{{ end }}">{{ . }}</span>
+{{- end -}}

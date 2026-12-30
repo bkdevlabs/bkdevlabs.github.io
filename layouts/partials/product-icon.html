@@ -1,0 +1,4 @@
+{{- /* Inlined so the icon takes its colour from the active theme */ -}}
+{{- with .Params.icon -}}
+<span class="product-icon-svg">{{ readFile (printf "static/assets/images/icons/%s.svg" .) | safeHTML }}</span>
+{{- end -}}

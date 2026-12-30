@@ -59,3 +59,6 @@ disableKinds = ["taxonomy", "term"]
   home = ["HTML"]
   page = ["HTML"]
   section = ["HTML"]
+
+[markup.goldmark.renderer]
+  unsafe = true  # lets posts use small bits of HTML such as <kbd>

@@ -1,0 +1,16 @@
+{{- /* Usage: partial "product-card.html" (dict "page" . "heading" "h3") */ -}}
+{{ $page := .page }}
+{{ $link := printf `<a class="card-link" href="%s">%s</a>` $page.RelPermalink $page.Title }}
+<div class="product-card{{ if $page.Params.featured }} product-card-featured{{ end }}">
+    {{ partial "product-icon.html" $page }}
+    <div class="product-card-body">
+        {{ printf "<%s>%s</%s>" .heading $link .heading | safeHTML }}
+        <p>{{ $page.Params.description }}</p>
+        <div class="product-card-footer">
+            {{ partial "status.html" $page }}
+            {{ with $page.Params.product_link }}
+            <a href="{{ . }}" class="read-more" target="_blank" rel="noopener">Try it →</a>
+            {{ end }}
+        </div>
+    </div>
+</div>

@@ -1,64 +1,21 @@
 ---
-title: Tutorial.dev
-date: 2025-06-08T10:00:00-05:00
+title: "tutorial.dev"
+date: 2025-06-06T10:00:00-05:00
 draft: false
-featured: true
-description: "The hosting platform for interactive tutorials, powered by tutorial.js CMS."
-version: "0.1"
-status: "Coming Soon"
-pricing: "To Be Determined"
-features: ["Instant Publishing", "Interactive Learning", "Analytics & Insights", "Developer-Friendly"]
-github_link: ""
-product_link: ""
-documentation_link: ""
-icon: "/assets/images/icons/tutorialdev.svg"
+weight: 3
+description: "Tutorials you do, not just read. A home for hands-on lessons, where the code runs right next to the explanation."
+status: "In the works"
+icon: "tutorialdev"
 ---
 
-**The premier hosting platform for interactive tutorials, powered by tutorial.js CMS.**
+## The itch
 
-Tutorial.dev is a specialized hosting service designed for educators, developers, and content creators who want to publish engaging, interactive tutorials without the hassle of managing infrastructure. Built on the tutorial.js CMS, it provides instant publishing, global CDN delivery, and a suite of tools to help your tutorials reach and engage learners worldwide.
+You know the routine. The tutorial is in one tab, the editor in another, and somewhere around step six your version stops matching theirs. You scroll back up and look for the thing you missed.
 
-## 🚀 Key Features
+Reading about code and writing it are different activities, and most tutorials only support the first.
 
-**Instant Publishing**
-- One-click deployment from tutorial.js CMS
-- Custom domain mapping (yourbrand.tutorial.dev)
-- SSL certificates and HTTPS by default
-- Global CDN for lightning-fast loading
+## Where it's headed
 
-**Interactive Learning**
-- Live code execution in 20+ programming languages
-- Embedded video streaming with adaptive quality
-- Interactive quizzes with real-time feedback
-- Progress tracking and completion certificates
+tutorial.dev is where we'd like to put them back together. Write a lesson, publish it, and let people run each step in place.
 
-**Analytics & Insights**
-- Detailed engagement metrics and learning analytics
-- User progress tracking and completion rates
-- Popular content identification and trending topics
-- A/B testing for tutorial optimization
-
-**Community Features**
-- Built-in commenting and discussion system
-- User ratings and reviews
-- Social sharing and bookmarking
-- Author profiles and follower system
-
-**Monetization Tools**
-- Subscription-based premium tutorials
-- One-time purchase options
-- Corporate training packages
-- Affiliate program for content creators
-
-**Developer-Friendly**
-- RESTful API for custom integrations
-- Embeddable tutorial widgets
-- White-label solutions for enterprises
-- Webhook notifications for tutorial events
-
-## 💼 Perfect For
-- **Coding Bootcamps** - Host comprehensive curriculum with progress tracking
-- **Tech Companies** - Create customer onboarding and developer documentation
-- **Individual Educators** - Monetize expertise with premium tutorial content
-- **Open Source Projects** - Provide interactive documentation and tutorials
-
+We plan to be its first authors. The tutorials we write for this site will be the test: if the tool annoys us, it isn't finished.

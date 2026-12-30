@@ -2,6 +2,15 @@
    Forest Theme Variables
    ========================= */
 :root {
+    /* Override main.css colors for forest theme */
+    --primary-color: #1f3320;
+    --secondary-color: #2f3f2f;
+    --accent-color: #3d4f33;
+    --bg-color: #ffffff;
+    --light-gray: #f0fff0;
+    --border-color: #a9bf9c;
+    --live-color: #1a5c2a;
+
     /* Forest Environment Colors - Pleasant and Soft */
     --forest-sky-blue: #87CEEB;
     --forest-soft-mint: #F0FFF0;
@@ -45,8 +54,8 @@
     --nav-forest-medium: rgba(152, 251, 152, 0.9);
     --nav-border-forest: rgba(107, 142, 35, 0.3);
     --nav-shadow-forest: rgba(85, 107, 47, 0.1);
-    --nav-logo-forest: rgba(85, 107, 47, 0.9);
-    --nav-link-forest: rgba(107, 142, 35, 0.8);
+    --nav-logo-forest: #1f3320;
+    --nav-link-forest: #33452a;
     --nav-link-forest-hover: rgba(85, 107, 47, 1);
     
     /* Card Colors - Forest Theme */
@@ -407,23 +416,13 @@ nav {
 /* =========================
    Products Section - Forest Theme
    ========================= */
-.products-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: var(--spacing-xxxl);
-}
-
 .product-card {
-    text-align: center;
-    padding: 3rem 2rem;
     background: linear-gradient(135deg, 
         var(--card-forest-light) 0%,
         var(--card-forest-medium) 50%,
         var(--card-forest-sage) 100%
     );
     border: 1px solid var(--card-border-forest);
-    border-radius: var(--radius-md);
-    transition: all 0.3s ease;
     backdrop-filter: blur(5px);
     box-shadow: 
         0 4px 20px var(--card-shadow-forest),
@@ -454,10 +453,7 @@ nav {
 }
 
 .product-card h3 {
-    font-size: 1.25rem;
-    margin-bottom: var(--spacing-xl);
     color: var(--nav-logo-forest);
-    font-weight: var(--font-weight-medium);
     text-shadow: 0 1px 2px rgba(255, 255, 255, 0.3);
 }
 
@@ -467,40 +463,7 @@ nav {
 }
 
 /* Forest-themed product icons */
-.product-icon {
-    width: 60px;
-    height: 60px;
-    margin: 0 auto var(--spacing-xl);
-    background: linear-gradient(135deg, 
-        var(--card-accent-forest) 0%,
-        var(--card-accent-forest-dark) 100%
-    );
-    border-radius: 50%;
-    box-shadow: 
-        0 4px 15px var(--card-shadow-forest-hover),
-        inset 0 2px 4px rgba(255, 255, 255, 0.3);
-    position: relative;
-}
-
-.product-icon::before {
-    content: '';
-    position: absolute;
-    top: 15%;
-    left: 15%;
-    width: 70%;
-    height: 70%;
-    background: radial-gradient(circle, 
-        rgba(255, 255, 255, 0.4) 0%,
-        transparent 70%
-    );
-    border-radius: 50%;
-}
-
 .product-icon-svg {
-    width: 60px;
-    height: 60px;
-    display: block;
-    margin: 0 auto var(--spacing-xl);
     filter: drop-shadow(0 2px 8px var(--card-shadow-forest-hover));
 }
 

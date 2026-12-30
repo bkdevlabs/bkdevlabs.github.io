@@ -1,12 +1,14 @@
 baseURL = "https://bkdevlabs.com/"
 languageCode = "en-us"
-title = "BKDevLabs - Digital Web Development Agency"
+title = "BKDevLabs | Independent product agency"
 
 disableKinds = ["taxonomy", "term"]
 
 [params]
-  description = "A boutique digital web development agency focused on turning your vision into elegant, high-performance web solutions."
+  description = "BKDevLabs is a small product agency that builds its own ideas: tools for developers, tutorials worth finishing, and the occasional experiment."
   author = "BKDevLabs"
+  email = "bhar1red@gmail.com"
+  github = "https://github.com/bkdevlabs"
 
   # Each id matches a stylesheet in static/css (default is main.css on its own)
   [[params.themes]]
@@ -36,24 +38,19 @@ disableKinds = ["taxonomy", "term"]
 
 [menu]
   [[menu.main]]
-    name = "About"
-    url = "/about"
+    name = "Products"
+    url = "/products/"
     weight = 1
 
   [[menu.main]]
-    name = "Our Work"
-    url = "/work"
+    name = "Blog"
+    url = "/blog/"
     weight = 2
 
   [[menu.main]]
-    name = "Products"
-    url = "/products"
+    name = "About"
+    url = "/about/"
     weight = 3
-
-  [[menu.main]]
-    name = "Blog"
-    url = "/blog"
-    weight = 4
 
 [outputs]
   home = ["HTML"]

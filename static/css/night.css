@@ -398,10 +398,6 @@ p {
     color: var(--text-secondary-night);
 }
 
-.about-text {
-    color: var(--text-secondary-night);
-}
-
 .value-item p {
     color: var(--text-accent-night);
 }
@@ -624,14 +620,6 @@ a {
 
 a:hover {
     color: var(--text-accent-night);
-}
-
-.view-all-link {
-    color: var(--text-primary-night) !important;
-}
-
-.view-all-link:hover {
-    color: var(--text-accent-night) !important;
 }
 
 .back-link {

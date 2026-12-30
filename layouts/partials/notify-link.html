@@ -1,0 +1,3 @@
+{{- /* The waitlist: an email with the subject filled in. Usage: (dict "page" . "class" "read-more") */ -}}
+{{- $subject := printf "Tell me when %s is ready" .page.Title -}}
+<a href="mailto:{{ .page.Site.Params.email }}?subject={{ replace $subject " " "%20" }}" class="{{ .class }}" aria-label="{{ $subject }}">Tell me when it's ready</a>

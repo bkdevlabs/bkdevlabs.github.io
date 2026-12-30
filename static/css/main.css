@@ -31,6 +31,7 @@
     --font-size-lg: 1.25rem;    /* 20px */
     --font-size-xl: 1.5rem;     /* 24px */
     --font-size-xxl: 2.5rem;    /* 40px */
+    --font-size-flagship: clamp(2.5rem, 4vw, 3.25rem);
     --font-size-xxxl: 4rem;     /* 64px */
 
     --font-weight-light: 300;
@@ -69,6 +70,10 @@
 * {
     margin: 0;
     box-sizing: border-box;
+}
+
+html {
+    scroll-padding-top: 90px;
 }
 
 body {
@@ -243,7 +248,7 @@ section {
     max-width: 640px;
 }
 
-.hero-links {
+.button-row {
     display: flex;
     flex-wrap: wrap;
     gap: var(--spacing-lg);
@@ -414,6 +419,55 @@ h2 {
 }
 
 /* =========================
+   Flagship Product
+   ========================= */
+.flagship {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: center;
+    gap: var(--spacing-xxxl);
+}
+
+.flagship h2 {
+    margin: var(--spacing-md) 0 var(--spacing-lg);
+    font-size: var(--font-size-flagship);
+}
+
+.flagship-title {
+    color: inherit;
+    text-decoration: none;
+}
+
+.flagship p {
+    margin-bottom: var(--spacing-xl);
+    font-size: var(--font-size-md);
+}
+
+.flagship-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+}
+
+.single-image {
+    max-width: 900px;
+    margin: 0 auto var(--spacing-section);
+}
+
+@media (max-width: 900px) {
+    .flagship {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .single-image {
+        width: calc(100% - 2 * var(--spacing-xl));
+    }
+}
+
+/* =========================
    Products Section
    ========================= */
 .products-grid {
@@ -436,17 +490,6 @@ h2 {
     transform: translateY(-3px);
 }
 
-.product-card-featured {
-    grid-column: 1 / -1;
-}
-
-.product-card-body {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-}
-
-.product-card h2,
 .product-card h3 {
     font-size: var(--font-size-xl);
     color: var(--primary-color);
@@ -457,16 +500,6 @@ h2 {
 .product-card p {
     max-width: 60ch;
     margin-bottom: var(--spacing-xl);
-}
-
-.product-card-featured h2,
-.product-card-featured h3 {
-    font-size: var(--font-size-xxl);
-    font-weight: var(--font-weight-light);
-}
-
-.product-card-featured p {
-    font-size: var(--font-size-md);
 }
 
 .product-card-footer {
@@ -511,6 +544,16 @@ h2 {
 .product-card .read-more {
     position: relative;
     z-index: 1;
+}
+
+.bench-follow {
+    margin-top: var(--spacing-xl);
+    color: var(--accent-color);
+}
+
+.bench-follow a {
+    color: var(--primary-color);
+    text-underline-offset: 0.2em;
 }
 
 /* =========================

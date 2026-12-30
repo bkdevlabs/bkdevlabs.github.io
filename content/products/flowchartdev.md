@@ -3,7 +3,6 @@ title: "flowchart.dev"
 date: 2025-06-08T10:00:00-05:00
 draft: false
 weight: 1
-featured: true
 live: true
 description: "Paste some Mermaid or drag a few shapes around, then export the result or send someone the link. No account, and your diagram never leaves the browser."
 status: "Live"
@@ -12,6 +11,9 @@ github_link: "https://github.com/bkdevlabs/flowchart.dev"
 product_link: "https://flowchart.dev/"
 documentation_link: "https://github.com/bkdevlabs/flowchart.dev/blob/main/README.md"
 icon: "flowchartdev"
+screenshot:
+  src: "assets/images/products/flowchartdev.webp"
+  alt: "flowchart.dev with Mermaid code on the left and the matching API request flowchart on the right"
 ---
 
 ## Why another diagram tool?
@@ -45,6 +47,16 @@ PNG and SVG exports can carry the editable diagram inside them. Drop one back on
 | Export | <kbd>Ctrl/⌘ E</kbd> |
 | Fit to screen | <kbd>Shift 1</kbd> |
 
+## Quick answers
+
+**Is flowchart.dev free?** Yes. There's no account and no paid tier.
+
+**Does it upload my diagrams?** No. They're saved in your browser, and share links carry the diagram inside the URL.
+
+**Can it open draw.io files?** Yes, `.drawio` and `.xml` files open as editable shapes. Only the first page is imported.
+
+**Does it work with Mermaid?** Yes, for `flowchart` and `graph` diagrams. Paste the code in and edit the result by hand.
+
 ## Under the hood
 
-It's a static site written in plain JavaScript, with no framework, no build step and no third-party code. Diagrams save to your own browser as you work. The source is on GitHub if you'd like to see how it's put together.
+It's a static site written in plain JavaScript, with no framework, no build step and no third-party code. Diagrams save to your own browser as you work. It's open source under the MIT license, and the code is on GitHub if you'd like to see how it's put together.

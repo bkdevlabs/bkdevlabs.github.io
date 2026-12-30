@@ -4,11 +4,5 @@
     <p>{{ .Params.description }}</p>
 </div>
 
-<div class="list-container">
-    <div class="products-grid">
-        {{ range .RegularPages.ByWeight }}
-        {{ partial "product-card.html" (dict "page" . "heading" "h2") }}
-        {{ end }}
-    </div>
-</div>
+{{ partial "products.html" . }}
 {{ end }}

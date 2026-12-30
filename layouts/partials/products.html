@@ -1,0 +1,38 @@
+{{- /* Live products get the big treatment; the rest sit together on the bench. */ -}}
+{{ $products := (where .Site.RegularPages "Section" "products").ByWeight }}
+
+{{ range where $products "Params.live" true }}
+<section class="flagship" aria-labelledby="{{ .File.ContentBaseName }}">
+    <div class="flagship-text">
+        {{ partial "status.html" . }}
+        <h2 id="{{ .File.ContentBaseName }}"><a class="flagship-title" href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        <p>{{ .Params.description }}</p>
+        <div class="button-row">
+            <a href="{{ .Params.product_link }}" class="project-link">Open {{ .Title }}</a>
+            <a href="{{ .RelPermalink }}" class="project-link secondary">How it works</a>
+        </div>
+    </div>
+    {{ with .Params.screenshot }}
+    <img class="flagship-image" src="{{ .src | relURL }}" alt="{{ .alt }}" width="1440" height="900" loading="lazy">
+    {{ end }}
+</section>
+{{ end }}
+
+<section id="bench">
+    <h2>On the bench</h2>
+    <p class="section-intro">Coming soon, in no particular order. Ask for a note and you'll get one email when it's ready, and nothing else.</p>
+    <div class="products-grid">
+        {{ range where $products "Params.live" "!=" true }}
+        <div class="product-card">
+            {{ partial "product-icon.html" . }}
+            <h3><a class="card-link" href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+            <p>{{ .Params.description }}</p>
+            <div class="product-card-footer">
+                {{ partial "status.html" . }}
+                {{ partial "notify-link.html" (dict "page" . "class" "read-more") }}
+            </div>
+        </div>
+        {{ end }}
+    </div>
+    <p class="bench-follow">Or <a href="{{ .Site.Params.github }}">follow along on GitHub</a>.</p>
+</section>

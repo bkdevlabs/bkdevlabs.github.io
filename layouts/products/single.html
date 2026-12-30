@@ -23,7 +23,17 @@
             {{ end }}
         </div>
         {{ end }}
+        {{ if not .Params.live }}
+        <div class="project-links">
+            {{ partial "notify-link.html" (dict "page" . "class" "project-link") }}
+            <a href="{{ .Site.Params.github }}" class="project-link secondary" target="_blank" rel="noopener">Follow on GitHub</a>
+        </div>
+        {{ end }}
     </div>
+
+    {{ with .Params.screenshot }}
+    <img class="single-image flagship-image" src="{{ .src | relURL }}" alt="{{ .alt }}" width="1440" height="900">
+    {{ end }}
 
     <div class="single-content">
         {{ .Content }}

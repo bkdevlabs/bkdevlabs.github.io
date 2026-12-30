@@ -4,24 +4,16 @@
         <div class="hero-content">
             <h1>{{ .Params.hero_title }}</h1>
             <p>{{ .Params.hero_subtitle }}</p>
-            <div class="hero-links">
-                <a href="{{ "/products/" | relURL }}" class="project-link">See the products</a>
-                <a href="{{ "/about/" | relURL }}" class="project-link secondary">Who we are</a>
+            <div class="button-row">
+                <a href="https://flowchart.dev/" class="project-link">Try flowchart.dev</a>
+                <a href="#bench" class="project-link secondary">See what's next</a>
             </div>
         </div>
         {{ partial "hero-flowchart.html" . }}
     </section>
 
-    <!-- Products -->
-    <section id="products">
-        <h2>Products</h2>
-        <p class="section-intro">{{ .Params.products_intro }}</p>
-        <div class="products-grid">
-            {{ range (where .Site.RegularPages "Section" "products").ByWeight }}
-            {{ partial "product-card.html" (dict "page" . "heading" "h3") }}
-            {{ end }}
-        </div>
-    </section>
+    <!-- Products: the live one first, then the bench -->
+    {{ partial "products.html" . }}
 
     <!-- What we make -->
     <section id="making">

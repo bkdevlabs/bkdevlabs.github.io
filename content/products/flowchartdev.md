@@ -1,5 +1,7 @@
 ---
 title: "flowchart.dev"
+seo_title: "flowchart.dev: free flowchart maker with Mermaid import"
+seo_description: "Free online flowchart maker. Turn Mermaid or draw.io files into diagrams you can edit by hand, then export PNG or SVG. No account, runs in your browser."
 date: 2025-06-08T10:00:00-05:00
 draft: false
 weight: 1

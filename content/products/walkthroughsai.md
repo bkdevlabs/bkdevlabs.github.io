@@ -1,5 +1,6 @@
 ---
 title: "walkthroughs.ai"
+seo_title: "walkthroughs.ai: AI-assisted guides (coming soon)"
 date: 2025-06-04T10:00:00-05:00
 draft: false
 weight: 5

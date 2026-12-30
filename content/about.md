@@ -1,9 +1,10 @@
 ---
 title: "About"
+seo_title: "About Bargav Kondapu and the agency"
 date: 2025-06-08T10:00:00-05:00
 draft: false
 summary: "A small product agency with a long list of ideas and a habit of actually building some of them."
-description: "BKDevLabs is a small product agency run by Bargav Kondapu, building developer tools, tutorials and experiments for the web."
+description: "BKDevLabs is run by Bargav Kondapu. It builds developer tools and tutorials, and takes on selected architecture and engineering advisory work."
 ---
 
 Most agencies build what other people ask for. We mostly build what we can't stop thinking about.

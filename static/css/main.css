@@ -196,6 +196,7 @@ nav.scrolled {
 
 @media (max-width: 480px) {
     .footer-links {
+        gap: var(--spacing-sm) var(--spacing-lg);
         margin-left: 0;
     }
 
@@ -472,7 +473,7 @@ h2 {
    ========================= */
 .products-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(max(34%, min(100%, 320px)), 1fr)); /* never more than two across */
     gap: var(--spacing-xl);
 }
 
@@ -504,8 +505,10 @@ h2 {
 
 .product-card-footer {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
+    gap: var(--spacing-xs) var(--spacing-lg);
     margin-top: auto;
 }
 

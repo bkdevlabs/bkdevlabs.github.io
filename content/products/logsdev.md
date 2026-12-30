@@ -1,5 +1,6 @@
 ---
 title: "logs.dev"
+seo_title: "logs.dev: a simpler way to read logs (coming soon)"
 date: 2025-06-07T10:00:00-05:00
 draft: false
 weight: 2

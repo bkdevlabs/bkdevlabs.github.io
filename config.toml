@@ -1,19 +1,19 @@
 baseURL = "https://bkdevlabs.com/"
-languageCode = "en-us"
-title = "BKDevLabs | Developer tools, tutorials and web experiments"
+locale = "en-us"
+title = "BKDevLabs | Independent product studio for developer tools"
 
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 
 [params]
-  description = "BKDevLabs is an independent product agency. We build focused tools for web developers, starting with flowchart.dev, and write tutorials about what we learn."
+  description = "BKDevLabs is an independent product studio. We build focused tools for web developers, starting with flowchart.dev: a free flowchart maker that runs in your browser."
   author = "BKDevLabs"
   legalName = "BKDevLabs LLC"
   founder = "Bargav Kondapu"
   founderUrl = "https://bargavkondapu.com/"
   shareImage = "assets/images/share.png"
   shareImageAlt = "BKDevLabs: we build the tools we kept wishing for, next to a small flowchart"
-  email = "bhar1red@gmail.com"
+  email = "hello@bkdevlabs.com"  # used everywhere: templates, and pages through the email shortcode
   github = "https://github.com/bkdevlabs"
 
   # Each id matches a stylesheet in static/css (default is main.css on its own)
@@ -60,19 +60,24 @@ disableKinds = ["taxonomy", "term"]
 
   # Footer links
   [[menu.footer]]
+    name = "RSS"
+    url = "/blog/index.xml"
+    weight = 1
+
+  [[menu.footer]]
     name = "Advisory"
     url = "/about/#advisory"
-    weight = 1
+    weight = 2
 
   [[menu.footer]]
     name = "Privacy"
     url = "/privacy/"
-    weight = 2
+    weight = 3
 
   [[menu.footer]]
     name = "Terms"
     url = "/terms/"
-    weight = 3
+    weight = 4
 
 # /llms.txt: a plain summary of the site for AI assistants (layouts/index.llms.txt)
 [outputFormats.llms]
@@ -85,6 +90,10 @@ disableKinds = ["taxonomy", "term"]
   home = ["HTML", "llms"]
   page = ["HTML"]
   section = ["HTML"]
+
+[module.hugoVersion]
+  extended = false
+  min = "0.169.0"  # CI uses the version in .github/workflows/hugo.yml
 
 [markup.goldmark.renderer]
   unsafe = true  # lets posts use small bits of HTML such as <kbd>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.LanguageCode }}">
+<html lang="{{ .Site.Language.Locale }}">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,9 +11,7 @@
     {{ partial "seo.html" . }}
     <link rel="icon" type="image/svg+xml" href="{{ "assets/favicon.svg" | relURL }}">
     <link rel="icon" type="image/png" sizes="48x48" href="{{ "assets/favicon-48.png" | relURL }}">
-    {{ range .AlternativeOutputFormats }}
-    <link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ $.Site.Params.author }}">
-    {{ end }}
+    <link rel="alternate" type="application/rss+xml" href="{{ "blog/index.xml" | absURL }}" title="{{ .Site.Params.author }} blog">
     <link rel="apple-touch-icon" href="{{ "assets/apple-touch-icon.png" | relURL }}">
     <link rel="stylesheet" id="main-css" href="{{ "css/main.css" | relURL }}">
 

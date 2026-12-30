@@ -1,9 +1,9 @@
 {{- /* Titles, descriptions, share cards and structured data.
        Per page, set in front matter: seo_title, seo_description, canonicalUrl, image, image_alt. */ -}}
 {{- $site := .Site.Params -}}
-{{- $title := .Params.seo_title | default .Title -}}
+{{- $title := cond (eq .Kind "404") "Page not found" (.Params.seo_title | default .Title) -}}
 {{- $shareTitle := cond .IsHome .Site.Title $title -}}
-{{- $description := or .Params.seo_description .Params.description .Params.summary $site.description -}}
+{{- $description := or .Params.seo_description .Description .RawSummary $site.description -}}
 {{- $canonical := or .Params.canonicalUrl .Params.canonical_url .Permalink -}}
 {{- $image := .Params.image | default $site.shareImage | absURL -}}
 {{- $imageAlt := .Params.image_alt | default $site.shareImageAlt -}}
@@ -11,10 +11,14 @@
 {{- $dateFormat := "2006-01-02T15:04:05Z07:00" -}}
 <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $title }} | {{ $site.author }}{{ end }}</title>
 <meta name="description" content="{{ $description }}">
-<meta name="author" content="{{ $site.founder }}">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#ffffff">
+<meta name="author" content="{{ $site.founder }}">
+{{ if eq .Kind "404" }}
+<meta name="robots" content="noindex">
+{{ else }}
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="{{ $canonical }}">
+{{ end }}
 
 <meta property="og:site_name" content="{{ $site.author }}">
 <meta property="og:locale" content="en_US">
@@ -44,8 +48,8 @@
 {{- /* Structured data for search engines and AI assistants */ -}}
 {{- $orgId := printf "%s#organization" .Site.BaseURL -}}
 {{- $founderId := printf "%s#founder" .Site.BaseURL -}}
-{{- $org := dict "@type" "Organization" "@id" $orgId "name" $site.author "legalName" $site.legalName "url" .Site.BaseURL "description" $site.description "logo" ("assets/icon-512.png" | absURL) "founder" (dict "@id" $founderId) "sameAs" (slice $site.github) "knowsAbout" (slice "Developer tools" "Web development" "Software architecture" "Diagramming" "Technical tutorials") -}}
-{{- $person := dict "@type" "Person" "@id" $founderId "name" $site.founder "url" $site.founderUrl "worksFor" (dict "@id" $orgId) -}}
+{{- $org := dict "@type" "Organization" "@id" $orgId "name" $site.author "legalName" $site.legalName "email" $site.email "url" .Site.BaseURL "description" $site.description "logo" ("assets/icon-512.png" | absURL) "founder" (dict "@id" $founderId) "sameAs" (slice $site.github) "knowsAbout" (slice "Developer tools" "Web development" "Software architecture" "Diagramming") -}}
+{{- $person := dict "@type" "Person" "@id" $founderId "name" $site.founder "url" $site.founderUrl "jobTitle" "Founder" "worksFor" (dict "@id" $orgId) -}}
 {{- $website := dict "@type" "WebSite" "@id" (printf "%s#website" .Site.BaseURL) "name" $site.author "url" .Site.BaseURL "publisher" (dict "@id" $orgId) "inLanguage" "en-US" -}}
 {{- $graph := slice $org $person $website -}}
 {{- if $isPost -}}

@@ -15,19 +15,6 @@
     <!-- Products: the live one first, then the bench -->
     {{ partial "products.html" . }}
 
-    <!-- What we make -->
-    <section id="making">
-        <h2>{{ .Params.making_title }}</h2>
-        <div class="about-values">
-            {{ range .Params.making }}
-            <div class="value-item">
-                <h3>{{ .title }}</h3>
-                <p>{{ .description }}</p>
-            </div>
-            {{ end }}
-        </div>
-    </section>
-
     <!-- Blog -->
     <section id="blog">
         <h2>From the blog</h2>

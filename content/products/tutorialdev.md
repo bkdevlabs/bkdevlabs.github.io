@@ -1,6 +1,6 @@
 ---
 title: "tutorial.dev"
-seo_title: "tutorial.dev: hands-on coding tutorials (coming soon)"
+seo_title: "tutorial.dev: hands-on coding tutorials (in the works)"
 date: 2025-06-06T10:00:00-05:00
 draft: false
 weight: 3
@@ -19,4 +19,4 @@ Reading about code and writing it are different activities, and most tutorials o
 
 tutorial.dev is where we'd like to put them back together. Write a lesson, publish it, and let people run each step in place.
 
-We plan to be its first authors. The tutorials we write for this site will be the test: if the tool annoys us, it isn't finished.
+We plan to be its first authors, and that will be the test: if the tool annoys us, it isn't finished.

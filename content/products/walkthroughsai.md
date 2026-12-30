@@ -1,6 +1,6 @@
 ---
 title: "walkthroughs.ai"
-seo_title: "walkthroughs.ai: AI-assisted guides (coming soon)"
+seo_title: "walkthroughs.ai: AI-assisted guides (in the works)"
 date: 2025-06-04T10:00:00-05:00
 draft: false
 weight: 5
@@ -17,4 +17,4 @@ Guides go stale quietly. Someone moves a menu, a label changes, and the help pag
 
 If WalkthroughJS is the part that shows the steps, walkthroughs.ai is the part that helps write them. The idea is to let AI do the tedious first draft and flag the steps that no longer match, while a person decides what's worth saying.
 
-It's early, and we're still finding out where AI is useful here and where it's confidently wrong. Expect a few blog posts about the second kind.
+It's early, and we're still finding out where AI is useful here and where it's confidently wrong.

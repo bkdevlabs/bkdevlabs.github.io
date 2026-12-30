@@ -2,7 +2,7 @@
 <article>
     <div class="single-header">
         <h1>{{ .Title }}</h1>
-        {{ with .Params.summary }}
+        {{ with .RawSummary }}
         <p class="single-summary">{{ . }}</p>
         {{ end }}
         <div class="single-meta">
@@ -21,6 +21,7 @@
         {{ .Content }}
         <div class="single-footer">
             <a href="{{ "/blog/" | relURL }}" class="back-link">← All posts</a>
+            <a href="{{ "/blog/index.xml" | relURL }}" class="back-link">RSS feed</a>
         </div>
     </div>
 </article>

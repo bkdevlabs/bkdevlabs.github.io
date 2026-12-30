@@ -3,7 +3,7 @@
     <div class="single-header">
         {{ partial "product-icon.html" . }}
         <h1>{{ .Title }}</h1>
-        <p class="single-summary">{{ .Params.description }}</p>
+        <p class="single-summary">{{ .Description }}</p>
 
         <div class="single-meta">
             {{ partial "status.html" . }}
@@ -21,12 +21,6 @@
             {{ with .Params.documentation_link }}
             <a href="{{ . }}" class="project-link secondary" target="_blank" rel="noopener">Docs</a>
             {{ end }}
-        </div>
-        {{ end }}
-        {{ if not .Params.live }}
-        <div class="project-links">
-            {{ partial "notify-link.html" (dict "page" . "class" "project-link") }}
-            <a href="{{ .Site.Params.github }}" class="project-link secondary" target="_blank" rel="noopener">Follow on GitHub</a>
         </div>
         {{ end }}
     </div>

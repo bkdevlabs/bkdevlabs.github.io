@@ -1,0 +1,5 @@
+{{- /* A link to the address set as params.email in config.toml.
+       Usage: {{< email >}}, or {{< email subject="Advisory" text="tell me about it" >}} */ -}}
+{{- $email := site.Params.email -}}
+<a href="mailto:{{ $email }}{{ with .Get "subject" }}?subject={{ replace . " " "%20" }}{{ end }}">{{ .Get "text" | default $email }}</a>
+{{- /* trim the newline */ -}}

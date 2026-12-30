@@ -10,7 +10,7 @@ These terms cover bkdevlabs.com, run by BKDevLabs LLC. By using the site, you ag
 
 ## Using the site
 
-Read it, link to it, learn from it. Please don't try to break it, overload it, or use it for anything illegal. If you find a security problem, [tell us](mailto:bhar1red@gmail.com?subject=Security) and give us a fair chance to fix it before making it public.
+Read it, link to it, learn from it. Please don't try to break it, overload it, or use it for anything illegal. If you find a security problem, {{< email subject="Security" text="tell us" >}} and give us a fair chance to fix it before making it public.
 
 ## What belongs to whom
 
@@ -34,4 +34,4 @@ Nothing on this site is an offer or a contract. If we do a project together, a s
 
 ## Changes and questions
 
-We may update these terms, and the date at the top will tell you when. Questions go to [bhar1red@gmail.com](mailto:bhar1red@gmail.com).
+We may update these terms, and the date at the top will tell you when. Questions go to {{< email >}}.

@@ -403,10 +403,6 @@ p {
     color: var(--text-secondary-night);
 }
 
-.value-item p {
-    color: var(--text-accent-night);
-}
-
 .list-header p {
     color: var(--text-accent-night);
 }

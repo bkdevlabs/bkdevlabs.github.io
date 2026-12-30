@@ -20,7 +20,7 @@ screenshot:
 
 ## Why another diagram tool?
 
-I've been a fan of draw.io for years, and I still am. But most of the diagrams I draw are small: a request going through three services, a decision I need to explain in a pull request. For those I wanted something that opens instantly, stays out of the way, and doesn't ask me to sign up first.
+We've been fans of draw.io for years, and we still are. But most of the diagrams we draw are small: a request going through three services, a decision we need to explain in a pull request. For those we wanted something that opens instantly, stays out of the way, and doesn't ask us to sign up first.
 
 So flowchart.dev is mostly canvas. The controls float on top of it, and everything else is behind <kbd>⌘K</kbd>.
 
@@ -51,13 +51,13 @@ PNG and SVG exports can carry the editable diagram inside them. Drop one back on
 
 ## Quick answers
 
-**Is flowchart.dev free?** Yes. There's no account and no paid tier.
+**Is flowchart.dev free?** Yes, and you don't need an account.
 
 **Does it upload my diagrams?** No. They're saved in your browser, and share links carry the diagram inside the URL.
 
-**Can it open draw.io files?** Yes, `.drawio` and `.xml` files open as editable shapes. Only the first page is imported.
+**Can it open draw.io files?** Yes, `.drawio` and `.xml` files open as editable shapes. Only the first page is imported. If you just need the code, use the [draw.io to Mermaid converter](https://flowchart.dev/drawio-to-mermaid/).
 
-**Does it work with Mermaid?** Yes, for `flowchart` and `graph` diagrams. Paste the code in and edit the result by hand.
+**Does it work with Mermaid?** Yes, for `flowchart` and `graph` diagrams. Paste the code in and edit the result by hand, or go straight from [Mermaid to PNG or SVG](https://flowchart.dev/mermaid-to-png/).
 
 ## Under the hood
 

@@ -1,7 +1,7 @@
 {{ define "main" }}
 <div class="list-header">
     <h1>{{ .Title }}</h1>
-    <p>{{ .Params.description }}</p>
+    <p>{{ .Description }} <a href="{{ "/blog/index.xml" | relURL }}">Subscribe by RSS</a>.</p>
 </div>
 
 <div class="list-container">

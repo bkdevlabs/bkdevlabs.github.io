@@ -19,28 +19,8 @@
     <link rel="apple-touch-icon" href="{{ "assets/apple-touch-icon.png" | relURL }}">
     <link rel="stylesheet" id="main-css" href="{{ "css/main.css" | relURL }}">
 
-    <!-- Apply the saved theme before first paint. theme-switcher.js takes over from here. -->
-    <script>
-        (function () {
-            var theme = null;
-            try {
-                theme = localStorage.getItem('selectedTheme');
-                if (!theme) {
-                    var cookie = document.cookie.match(/(?:^|; )theme=([^;]+)/);
-                    theme = cookie && cookie[1];
-                }
-            } catch (e) { /* storage blocked: stay on the default theme */ }
-            var known = [{{ range $i, $t := .Site.Params.themes }}{{ if $i }}, {{ end }}{{ $t.id }}{{ end }}];
-            if (!theme || theme === 'default' || known.indexOf(theme) === -1) return;
-
-            document.documentElement.classList.add('theme-' + theme);
-            var link = document.createElement('link');
-            link.rel = 'stylesheet';
-            link.href = document.getElementById('main-css').href.replace('main.css', theme + '.css');
-            link.setAttribute('data-theme', theme);
-            document.head.appendChild(link);
-        })();
-    </script>
+    <!-- Applies the saved theme before first paint, so it must not be deferred -->
+    <script src="{{ "js/theme-init.js" | relURL }}" data-themes="{{ range $i, $t := .Site.Params.themes }}{{ if $i }} {{ end }}{{ $t.id }}{{ end }}"></script>
 </head>
 <body>
     <!-- Scenery. Empty in the default theme; each theme paints its own. -->

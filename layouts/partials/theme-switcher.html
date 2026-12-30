@@ -1,16 +1,7 @@
-<div class="theme-switcher">
-    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Change theme" aria-expanded="false" aria-controls="theme-dropdown">
-        <svg class="theme-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M12 2V6M12 18V22M4.93 4.93L7.76 7.76M16.24 16.24L19.07 19.07M2 12H6M18 12H22M4.93 19.07L7.76 16.24M16.24 7.76L19.07 4.93" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
+<div class="theme-switcher" role="group" aria-label="Theme">
+    {{ range .Site.Params.themes }}
+    <button class="theme-option" type="button" data-theme="{{ .id }}" data-color="{{ .color }}" aria-label="{{ .name }} theme" title="{{ .name }}" aria-pressed="false">
+        <span class="theme-preview theme-preview-{{ .id }}"></span>
     </button>
-
-    <div class="theme-dropdown" id="theme-dropdown">
-        {{ range .Site.Params.themes }}
-        <button class="theme-option" type="button" data-theme="{{ .id }}" data-color="{{ .color }}" aria-pressed="false">
-            <span class="theme-preview theme-preview-{{ .id }}"></span>
-            <span>{{ .name }}</span>
-        </button>
-        {{ end }}
-    </div>
+    {{ end }}
 </div>

@@ -8,5 +8,6 @@
             <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>
             {{ end }}
         </ul>
+        {{ partial "theme-switcher.html" . }}
     </div>
 </footer>

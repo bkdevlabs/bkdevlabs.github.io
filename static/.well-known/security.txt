@@ -1,4 +1,4 @@
-# Found a security problem? Please tell me before telling everyone else.
+# Found a security problem? Please tell us before telling everyone else.
 Contact: https://bkdevlabs.com/about/#say-hello
 Expires: 2027-12-01T00:00:00Z
 Preferred-Languages: en

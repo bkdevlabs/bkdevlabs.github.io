@@ -2,7 +2,7 @@
 
 > {{ .Site.Params.description }}
 
-{{ .Site.Params.author }} ({{ .Site.Params.legalName }}) is an independent product studio, founded and run by {{ .Site.Params.founder }}. It builds its own products, and also takes on selected architecture and engineering advisory work. To get in touch, see {{ "about/" | absURL }}#say-hello
+{{ .Site.Params.author }} ({{ .Site.Params.legalName }}) is an independent product studio run by {{ .Site.Params.founder }}. It builds its own products, and also takes on selected architecture and engineering advisory work. To get in touch, see {{ "about/" | absURL }}#say-hello
 
 ## Products
 {{ range (where .Site.RegularPages "Section" "products").ByWeight }}
@@ -16,6 +16,6 @@
 
 ## Company
 
-- [About]({{ "about/" | absURL }}): how the studio works, who runs it, and past client projects
+- [About]({{ "about/" | absURL }}): how the studio works and who runs it
 - [Privacy]({{ "privacy/" | absURL }})
 - [Terms]({{ "terms/" | absURL }})

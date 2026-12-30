@@ -13,10 +13,10 @@ icon: "logsdev"
 
 When something breaks, the answer is usually in the logs. So are forty thousand lines that have nothing to do with it.
 
-Most people deal with this by opening the file, searching for "error", getting nine hundred results, and scrolling. There are big platforms that do better, but they want an agent, a contract and an afternoon of setup. Often you just have one file and one question.
+Most of us deal with this by opening the file, searching for "error", getting nine hundred results, and scrolling. There are big platforms that do better, but they want an agent, a contract and an afternoon of setup. Often you just have one file and one question.
 
 ## Where it's headed
 
-logs.dev is my attempt at the small version: get your logs in, quiet the noise, and see what happened in the order it happened.
+logs.dev is our attempt at the small version: get your logs in, quiet the noise, and see what happened in the order it happened.
 
 It isn't ready yet. When there's something worth trying, it will show up here first.

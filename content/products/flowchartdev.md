@@ -20,7 +20,7 @@ screenshot:
 
 ## Why another diagram tool?
 
-I've been a fan of draw.io for years, and I still am. But most of the diagrams I draw are small: a request going through three services, a decision I need to explain in a pull request. For those I wanted something that opens instantly, stays out of the way, and doesn't ask me to sign up first.
+We've been fans of draw.io for years, and we still are. But most of the diagrams we draw are small: a request going through three services, a decision we need to explain in a pull request. For those we wanted something that opens instantly, stays out of the way, and doesn't ask us to sign up first.
 
 So flowchart.dev is mostly canvas. The controls float on top of it, and everything else is behind <kbd>⌘K</kbd>.
 

@@ -3,7 +3,7 @@ title: "Haveli Bistro"
 date: 2018-03-20T01:43:11-05:00
 draft: false
 featured: true
-description: "Haveli Bistro is an upscale Indian restaurant in downtown Columbus, Ohio. I developed their brand identity, digital marketing, and website."
+description: "Haveli Bistro is an upscale Indian restaurant in downtown Columbus, Ohio. We developed their brand identity, digital marketing, and website."
 client: "Haveli Bistro"
 short_description: "Brand, menus, website and local search for a new restaurant in downtown Columbus, Ohio."
 duration: "6 months"
@@ -11,7 +11,7 @@ status: "Production"
 product_link: "https://havelibistro.com/"
 ---
 
-When an upscale dining establishment enters a competitive downtown market like Columbus, Ohio, success hinges on immediate visibility and brand cohesion. For Haveli Bistro, I directed the digital market entry, visual identity, and online discovery strategy to position the new venue as a premier local culinary destination.
+When an upscale dining establishment enters a competitive downtown market like Columbus, Ohio, success hinges on immediate visibility and brand cohesion. For Haveli Bistro, we directed the digital market entry, visual identity, and online discovery strategy to position the new venue as a premier local culinary destination.
 
 
 ### The Objective
@@ -37,7 +37,7 @@ The website was designed as a high-conversion marketing asset, built specificall
 
 #### Digital Marketing & Local Search Optimization
 
-A beautiful brand is useless if local diners cannot find it. I implemented a targeted local marketing layer to dominate search intent in the downtown Columbus area.
+A beautiful brand is useless if local diners cannot find it. We implemented a targeted local marketing layer to dominate search intent in the downtown Columbus area.
 
 **Local Search Strategy**: Structured the website content to rank for high-intent search terms like "upscale dining Columbus" and specific regional cuisine keywords.
 

@@ -32,8 +32,8 @@ And we want to leave room to play. The web can do a lot more than most of us ask
 
 I'm Bargav Kondapu, a developer. BKDevLabs is where I put the ideas that don't fit inside a day job. I also write at [bargavkondapu.com](https://bargavkondapu.com/).
 
-<span id="advisory"></span>BKDevLabs also takes on selected architecture and engineering advisory work. If that's what you need, [tell me about it](mailto:bhar1red@gmail.com?subject=Advisory).
+<span id="advisory"></span>BKDevLabs also takes on selected architecture and engineering advisory work. If that's what you need, {{< email subject="Advisory" text="tell me about it" >}}.
 
 ## Say hello
 
-If you've found a bug, have an idea, or want to argue about arrowheads, write to [bhar1red@gmail.com](mailto:bhar1red@gmail.com). A person will read it.
+If you've found a bug, have an idea, or want to argue about arrowheads, write to {{< email >}}. A person will read it.

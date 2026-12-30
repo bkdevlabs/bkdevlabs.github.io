@@ -1,6 +1,6 @@
 ---
 title: "tutorial.dev"
-seo_title: "tutorial.dev: hands-on coding tutorials (coming soon)"
+seo_title: "tutorial.dev: hands-on coding tutorials (in the works)"
 date: 2025-06-06T10:00:00-05:00
 draft: false
 weight: 3

@@ -2,7 +2,7 @@
 
 > {{ .Site.Params.description }}
 
-{{ .Site.Params.author }} ({{ .Site.Params.legalName }}) is an independent product studio run by {{ .Site.Params.founder }}. It builds its own products, and also takes on selected architecture and engineering advisory work. To get in touch, see {{ "about/" | absURL }}#say-hello
+{{ .Site.Params.author }} ({{ .Site.Params.legalName }}) is an independent product studio run by {{ .Site.Params.founder }}. It builds its own products, and also takes on selected architecture and engineering advisory work. To get in touch, write to {{ .Site.Params.email }}
 
 ## Products
 {{ range (where .Site.RegularPages "Section" "products").ByWeight }}

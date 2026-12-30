@@ -23,11 +23,6 @@
             {{ end }}
         </div>
         {{ end }}
-        {{ if not .Params.live }}
-        <div class="project-links">
-            {{ partial "notify-link.html" (dict "page" . "class" "project-link") }}
-        </div>
-        {{ end }}
     </div>
 
     {{ with .Params.screenshot }}

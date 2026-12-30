@@ -13,7 +13,7 @@ disableKinds = ["taxonomy", "term"]
   founderUrl = "https://bargavkondapu.com/"
   shareImage = "assets/images/share.png"
   shareImageAlt = "BKDevLabs: we build the tools we kept wishing for, next to a small flowchart"
-  email = "bhar1red@gmail.com"
+  email = "hello@bkdevlabs.com"  # used everywhere: templates, and pages through the email shortcode
   github = "https://github.com/bkdevlabs"
 
   # Each id matches a stylesheet in static/css (default is main.css on its own)

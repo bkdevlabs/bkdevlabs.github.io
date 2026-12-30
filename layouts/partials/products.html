@@ -20,17 +20,14 @@
 
 <section id="bench">
     <h2>On the bench</h2>
-    <p class="section-intro">Coming soon, in no particular order. Ask for a note and you'll get one email when it's ready, and nothing else.</p>
+    <p class="section-intro">Ideas we're working on. There are no dates, and some may never leave the bench.</p>
     <div class="products-grid">
         {{ range where $products "Params.live" "!=" true }}
         <div class="product-card">
             {{ partial "product-icon.html" . }}
             <h3><a class="card-link" href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
             <p>{{ .Description }}</p>
-            <div class="product-card-footer">
-                {{ partial "status.html" . }}
-                {{ partial "notify-link.html" (dict "page" . "class" "read-more") }}
-            </div>
+            <div class="product-card-footer">{{ partial "status.html" . }}</div>
         </div>
         {{ end }}
     </div>

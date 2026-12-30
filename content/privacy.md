@@ -20,7 +20,7 @@ The site is hosted on GitHub Pages. Like any web host, GitHub logs visitors' IP 
 
 ## If you email us
 
-We'll have your address and whatever you wrote. We use it to reply, or to tell you about a product if you asked to hear when it's ready. We don't sell it, share it for marketing, or add you to anything you didn't ask for. Ask us to delete it and we will.
+We'll have your address and whatever you wrote. We use it to reply. We don't sell it, share it for marketing, or add you to anything you didn't ask for. Ask us to delete it and we will.
 
 ## Our products
 
@@ -32,4 +32,4 @@ We link to places we don't run. Their privacy practices are their own.
 
 ## Changes and questions
 
-If this changes, we'll update this page and the date at the top. For anything else, write to [bhar1red@gmail.com](mailto:bhar1red@gmail.com).
+If this changes, we'll update this page and the date at the top. For anything else, write to {{< email >}}.

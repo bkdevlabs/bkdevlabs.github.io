@@ -483,11 +483,6 @@ h2 {
 }
 
 .product-card-footer {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: var(--spacing-xs) var(--spacing-lg);
     margin-top: auto;
 }
 
@@ -521,11 +516,6 @@ h2 {
     content: '';
     position: absolute;
     inset: 0;
-}
-
-.product-card .read-more {
-    position: relative;
-    z-index: 1;
 }
 
 /* =========================

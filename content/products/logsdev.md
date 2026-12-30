@@ -1,6 +1,6 @@
 ---
 title: "logs.dev"
-seo_title: "logs.dev: a simpler way to read logs (coming soon)"
+seo_title: "logs.dev: a simpler way to read logs (in the works)"
 date: 2025-06-07T10:00:00-05:00
 draft: false
 weight: 2
@@ -19,4 +19,4 @@ Most of us deal with this by opening the file, searching for "error", getting ni
 
 logs.dev is our attempt at the small version: get your logs in, quiet the noise, and see what happened in the order it happened.
 
-It isn't ready yet. When there's something worth trying, it will show up here first.
+It isn't ready yet. If it gets there, it will show up here first.

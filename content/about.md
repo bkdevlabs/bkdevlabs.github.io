@@ -31,11 +31,13 @@ And we want to leave room to play. The web can do a lot more than most of us ask
 
 I'm Bargav Kondapu, a developer. BKDevLabs is where I put the ideas that don't fit inside a day job. I also write at [bargavkondapu.com](https://bargavkondapu.com/).
 
-Before any of these products, there was a lot of work on other people's: large content platforms, migrations, front ends, and once a restaurant's entire launch. I still take on a project now and then when the problem is interesting. It keeps me honest about what teams really need, and that finds its way back into the products.
+Before any of these products, there was a lot of work on other people's: large content platforms, migrations, front ends, and once a restaurant's entire launch. It taught me what teams really need, and that finds its way into the products.
 
 A couple of those projects:
 
 {{< selected-work >}}
+
+<span id="advisory"></span>BKDevLabs also takes on selected architecture and engineering advisory work. If that's what you need, [tell me about it](mailto:bhar1red@gmail.com?subject=Advisory).
 
 ## Say hello
 

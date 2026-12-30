@@ -4,7 +4,7 @@
         <ul class="footer-links">
             <li><a href="{{ .Site.Params.github }}">GitHub</a></li>
             <li><a href="mailto:{{ .Site.Params.email }}">Email</a></li>
-            {{ range .Site.Menus.legal }}
+            {{ range .Site.Menus.footer }}
             <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>
             {{ end }}
         </ul>

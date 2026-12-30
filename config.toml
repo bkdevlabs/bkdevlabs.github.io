@@ -53,15 +53,21 @@ disableKinds = ["taxonomy", "term"]
     url = "/about/"
     weight = 3
 
-  [[menu.legal]]
-    name = "Privacy"
-    url = "/privacy/"
+  # Footer links
+  [[menu.footer]]
+    name = "Advisory"
+    url = "/about/#advisory"
     weight = 1
 
-  [[menu.legal]]
+  [[menu.footer]]
+    name = "Privacy"
+    url = "/privacy/"
+    weight = 2
+
+  [[menu.footer]]
     name = "Terms"
     url = "/terms/"
-    weight = 2
+    weight = 3
 
 [outputs]
   home = ["HTML"]

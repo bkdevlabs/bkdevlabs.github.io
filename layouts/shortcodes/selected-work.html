@@ -2,7 +2,7 @@
     {{- range (where site.RegularPages "Section" "work").ByDate.Reverse }}
     <li>
         <a href="{{ .RelPermalink }}">{{ .Params.client | default .Title }}</a>
-        <span>{{ .Params.short_description | default .Params.description }}</span>
+        <span>{{ .Params.short_description | default .Description }}</span>
     </li>
     {{- end }}
 </ul>

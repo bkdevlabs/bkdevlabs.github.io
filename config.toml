@@ -1,5 +1,5 @@
 baseURL = "https://bkdevlabs.com/"
-languageCode = "en-us"
+locale = "en-us"
 title = "BKDevLabs | Developer tools, tutorials and web experiments"
 
 enableRobotsTXT = true
@@ -85,6 +85,10 @@ disableKinds = ["taxonomy", "term"]
   home = ["HTML", "llms"]
   page = ["HTML"]
   section = ["HTML"]
+
+[module.hugoVersion]
+  extended = false
+  min = "0.169.0"  # CI uses the version in .github/workflows/hugo.yml
 
 [markup.goldmark.renderer]
   unsafe = true  # lets posts use small bits of HTML such as <kbd>

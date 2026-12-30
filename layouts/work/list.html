@@ -1,7 +1,7 @@
 {{ define "main" }}
 <div class="list-header">
     <h1>{{ .Title }}</h1>
-    <p>{{ .Params.description }}</p>
+    <p>{{ .Description }}</p>
 </div>
 
 <div class="list-container">
@@ -9,7 +9,7 @@
         {{ range .Pages }}
         <div class="work-item">
             <h2><a class="card-link" href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-            <p>{{ .Params.description }}</p>
+            <p>{{ .Description }}</p>
         </div>
         {{ end }}
     </div>

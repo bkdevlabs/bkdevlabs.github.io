@@ -6,7 +6,7 @@
     <div class="flagship-text">
         {{ partial "status.html" . }}
         <h2 id="{{ .File.ContentBaseName }}"><a class="flagship-title" href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-        <p>{{ .Params.description }}</p>
+        <p>{{ .Description }}</p>
         <div class="button-row">
             <a href="{{ .Params.product_link }}" class="project-link">Open {{ .Title }}</a>
             <a href="{{ .RelPermalink }}" class="project-link secondary">How it works</a>
@@ -26,7 +26,7 @@
         <div class="product-card">
             {{ partial "product-icon.html" . }}
             <h3><a class="card-link" href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-            <p>{{ .Params.description }}</p>
+            <p>{{ .Description }}</p>
             <div class="product-card-footer">
                 {{ partial "status.html" . }}
                 {{ partial "notify-link.html" (dict "page" . "class" "read-more") }}

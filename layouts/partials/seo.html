@@ -3,7 +3,7 @@
 {{- $site := .Site.Params -}}
 {{- $title := .Params.seo_title | default .Title -}}
 {{- $shareTitle := cond .IsHome .Site.Title $title -}}
-{{- $description := or .Params.seo_description .Params.description .Params.summary $site.description -}}
+{{- $description := or .Params.seo_description .Description .RawSummary $site.description -}}
 {{- $canonical := or .Params.canonicalUrl .Params.canonical_url .Permalink -}}
 {{- $image := .Params.image | default $site.shareImage | absURL -}}
 {{- $imageAlt := .Params.image_alt | default $site.shareImageAlt -}}

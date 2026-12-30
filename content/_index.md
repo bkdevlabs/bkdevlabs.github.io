@@ -1,20 +1,21 @@
 ---
 title: "Home"
-hero_title: "Thoughtful web development for ambitious ideas"
-hero_subtitle: "A boutique agency focused on turning your vision into elegant, high-performance web solutions."
+hero_title: "We build the tools we kept wishing for."
+hero_subtitle: "BKDevLabs is a small product agency that works on its own ideas. We make things for people who build the web, then write down what we learned."
 
-about_content: |
-  BKDevLabs is a boutique digital web development agency dedicated to crafting custom web solutions with meticulous attention to detail. We believe in quality over quantity, working closely with each client to deliver exceptional digital experiences.
-  
-  Founded on the principles of clean code, innovative design, and client-focused development, we specialize in building modern web applications that are scalable, performant, and user-centric. Every project receives our full dedication and expertise.
+products_intro: "Each one started as a small annoyance that wouldn't go away."
 
-values:
-  - title: "Craftsmanship"
-    description: "Every line of code is written with purpose. We take pride in creating clean, maintainable solutions that stand the test of time."
-  - title: "Innovation"
-    description: "Staying at the forefront of web technologies to deliver modern solutions that give our clients a competitive edge."
-  - title: "Partnership"
-    description: "We work as an extension of your team, understanding your vision and translating it into digital reality."
-  - title: "Excellence"
-    description: "Committed to delivering nothing but the best, with a focus on performance, security, and user experience."
+making_title: "What we spend our time on"
+making:
+  - title: "Products"
+    description: "Focused tools that do one job properly. We use them ourselves, so when something's clumsy we're the first to be irritated by it."
+  - title: "Tutorials"
+    description: "The explanation we were looking for when we got stuck. Real code, the wrong turns included, and no ten-paragraph warm-up."
+  - title: "Experiments"
+    description: "New browser features, odd ideas, small helpers and little games. Some will grow into products. Some will just be fun for a weekend."
+
+blog_intro: "Notes from the bench: what we tried, what worked, what we'd do differently."
+
+closing_title: "Got a problem that keeps bugging you?"
+closing_text: "That's how all of these started. Tell us about it, or tell us what's broken in something we made. Both are useful."
 ---

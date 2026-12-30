@@ -1,67 +1,29 @@
-{{ define "title" }}Blog | {{ .Site.Title }}{{ end }}
-
 {{ define "main" }}
 <div class="list-header">
-    <h1>Blog</h1>
-    <p>Insights, tutorials, and thoughts on web development</p>
+    <h1>{{ .Title }}</h1>
+    <p>{{ .Params.description }}</p>
 </div>
 
 <div class="list-container">
     <div class="search-container">
-        <input type="text" class="search-input" placeholder="Search blog posts..." id="blog-search">
+        <input type="search" class="search-input" placeholder="Search posts" aria-label="Search posts" id="blog-search">
     </div>
-    
+
     <div class="blog-list" id="blog-list">
         {{ range .Pages }}
-        <article class="blog-list-item searchable-item" data-title="{{ .Title | lower }}" data-content="{{ .Plain | truncate 500 | lower }}">
-            <h2><a href="{{ .Permalink }}">{{ .Title }}</a></h2>
-            <div class="blog-meta">
-                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
-                <span class="separator">•</span>
-                <span>{{ .ReadingTime }} min read</span>
-            </div>
+        <article class="blog-list-item" data-search="{{ printf "%s %s %s" .Title (delimit (.Params.tags | default slice) " ") .Plain | lower }}">
+            <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+            <div class="blog-meta">{{ partial "post-meta.html" . }}</div>
             <p class="blog-excerpt">{{ .Summary }}</p>
-            <a href="{{ .Permalink }}" class="read-more">Read more →</a>
+            <a href="{{ .RelPermalink }}" class="read-more" aria-label="Read {{ .Title }}">Read it →</a>
         </article>
         {{ end }}
     </div>
-    
-    <div class="no-results" id="no-results" style="display: none;">
-        No blog posts found matching your search.
-    </div>
-</div>
 
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-    const searchInput = document.getElementById('blog-search');
-    const blogList = document.getElementById('blog-list');
-    const noResults = document.getElementById('no-results');
-    const items = document.querySelectorAll('.searchable-item');
-    
-    searchInput.addEventListener('input', function() {
-        const searchTerm = this.value.toLowerCase();
-        let hasResults = false;
-        
-        items.forEach(item => {
-            const title = item.dataset.title;
-            const content = item.dataset.content;
-            
-            if (title.includes(searchTerm) || content.includes(searchTerm)) {
-                item.style.display = 'block';
-                hasResults = true;
-            } else {
-                item.style.display = 'none';
-            }
-        });
-        
-        if (!hasResults && searchTerm) {
-            noResults.style.display = 'block';
-            blogList.style.display = 'none';
-        } else {
-            noResults.style.display = 'none';
-            blogList.style.display = 'block';
-        }
-    });
-});
-</script>
+    <p class="no-results" id="no-results" role="status" hidden>Nothing matches that. Try a shorter word?</p>
+</div>
+{{ end }}
+
+{{ define "scripts" }}
+<script src="{{ "js/blog-search.js" | relURL }}"></script>
 {{ end }}

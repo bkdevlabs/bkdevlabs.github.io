@@ -1,70 +1,34 @@
-{{ define "title" }}{{ .Title }} | {{ .Site.Title }}{{ end }}
-
 {{ define "main" }}
 <article>
     <div class="single-header">
-        {{ if .Params.icon }}
-        <img src="{{ .Params.icon }}" alt="{{ .Title }} icon" class="product-icon-svg"
-            loading="lazy" />
-        {{ else }}
-        <div class="product-icon"></div>
-        {{ end }}
+        {{ partial "product-icon.html" . }}
         <h1>{{ .Title }}</h1>
-        <p class="project-description">{{ .Params.description }}</p>
+        <p class="single-summary">{{ .Params.description }}</p>
 
         <div class="single-meta">
-            {{ if .Params.version }}
-            <div>
-                <strong>Version:</strong> {{ .Params.version }}
-            </div>
-            {{ end }}
-            {{ if .Params.status }}
-            <div>
-                <strong>Status:</strong> {{ .Params.status }}
-            </div>
-            {{ end }}
-            {{ if .Params.pricing }}
-            <div>
-                <strong>Pricing:</strong> {{ .Params.pricing }}
-            </div>
-            {{ end }}
+            {{ partial "status.html" . }}
+            {{ with .Params.pricing }}<span>{{ . }}</span>{{ end }}
         </div>
 
-        {{ if .Params.features }}
-        <div style="margin-top: 2rem;">
-            <h3 style="margin-bottom: 1rem;">Key Features</h3>
-            <div class="tech-grid">
-                {{ range .Params.features }}
-                <span class="tech-tag">{{ . }}</span>
-                {{ end }}
-            </div>
+        {{ if or .Params.product_link .Params.github_link .Params.documentation_link }}
+        <div class="project-links">
+            {{ with .Params.product_link }}
+            <a href="{{ . }}" class="project-link" target="_blank" rel="noopener">Open {{ $.Title }}</a>
+            {{ end }}
+            {{ with .Params.github_link }}
+            <a href="{{ . }}" class="project-link secondary" target="_blank" rel="noopener">Source</a>
+            {{ end }}
+            {{ with .Params.documentation_link }}
+            <a href="{{ . }}" class="project-link secondary" target="_blank" rel="noopener">Docs</a>
+            {{ end }}
         </div>
         {{ end }}
-
-        <div class="project-links">
-            {{ if .Params.product_link }}
-            <a href="{{ .Params.product_link }}" class="project-link" target="_blank" rel="noopener">
-                Try {{ .Title }}
-            </a>
-            {{ end }}
-            {{ if .Params.github_link }}
-            <a href="{{ .Params.github_link }}" class="project-link secondary" target="_blank" rel="noopener">
-                View on GitHub
-            </a>
-            {{ end }}
-            {{ if .Params.documentation_link }}
-            <a href="{{ .Params.documentation_link }}" class="project-link secondary" target="_blank" rel="noopener">
-                Documentation
-            </a>
-            {{ end }}
-        </div>
     </div>
 
     <div class="single-content">
         {{ .Content }}
-
-        <div style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border-color);">
-            <a href="/products/" class="back-link">← Back to Products</a>
+        <div class="single-footer">
+            <a href="{{ "/products/" | relURL }}" class="back-link">← All products</a>
         </div>
     </div>
 </article>

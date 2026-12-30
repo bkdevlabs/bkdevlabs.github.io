@@ -1,4 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" fill="transparent"/>
-  <text x="16" y="22" font-family="monospace" font-size="16" font-weight="bold" text-anchor="middle" fill="teal">&lt;/&gt;</text>
+  <style>
+    path { fill: #000; }
+    @media (prefers-color-scheme: dark) { path { fill: #fff; } }
+  </style>
+  <!-- A decision diamond, the shape every product starts with -->
+  <path fill-rule="evenodd" d="M16 1l15 15-15 15L1 16zM16 9l-7 7 7 7 7-7z"/>
 </svg>

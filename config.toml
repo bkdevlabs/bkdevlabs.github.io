@@ -1,33 +1,64 @@
 baseURL = "https://bkdevlabs.com/"
 languageCode = "en-us"
-title = "BKDevLabs - Digital Web Development Agency"
+title = "BKDevLabs | Independent product agency"
+
+disableKinds = ["taxonomy", "term"]
 
 [params]
-  description = "A boutique digital web development agency focused on turning your vision into elegant, high-performance web solutions."
+  description = "BKDevLabs is a small product agency that builds its own ideas: tools for developers, tutorials worth finishing, and the occasional experiment."
   author = "BKDevLabs"
+  email = "bhar1red@gmail.com"
+  github = "https://github.com/bkdevlabs"
+
+  # Each id matches a stylesheet in static/css (default is main.css on its own)
+  [[params.themes]]
+    id = "default"
+    name = "Default"
+    color = "#ffffff"
+
+  [[params.themes]]
+    id = "ocean"
+    name = "Ocean"
+    color = "#f0f8ff"
+
+  [[params.themes]]
+    id = "forest"
+    name = "Forest"
+    color = "#f0fff0"
+
+  [[params.themes]]
+    id = "night"
+    name = "Night"
+    color = "#1a1b3a"
+
+  [[params.themes]]
+    id = "circus"
+    name = "Circus"
+    color = "#fff8dc"
 
 [menu]
   [[menu.main]]
-    name = "About"
-    url = "/about"
+    name = "Products"
+    url = "/products/"
     weight = 1
 
   [[menu.main]]
-    name = "Our Work"
-    url = "/work"
+    name = "Blog"
+    url = "/blog/"
     weight = 2
 
   [[menu.main]]
-    name = "Products"
-    url = "/products"
+    name = "About"
+    url = "/about/"
     weight = 3
-
-  [[menu.main]]
-    name = "Blog"
-    url = "/blog"
-    weight = 4
 
 [outputs]
   home = ["HTML"]
   page = ["HTML"]
   section = ["HTML"]
+
+[markup.goldmark.renderer]
+  unsafe = true  # lets posts use small bits of HTML such as <kbd>
+
+[markup.highlight]
+  noClasses = false  # code colours come from the --code-* variables in css

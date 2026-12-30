@@ -1,0 +1,39 @@
+{{- /* How an idea becomes a product, drawn as a flowchart. Colours come from the theme variables. */ -}}
+<svg class="hero-flowchart" viewBox="0 0 390 432" role="img" aria-labelledby="flow-title flow-desc">
+    <title id="flow-title">How things get made here</title>
+    <desc id="flow-desc">Something annoys us. We build a small version. Are we still using it a month later? If yes, we ship it and write about it. If no, it goes in the drawer.</desc>
+    <g class="flow-lines">
+        <path d="M140 54v46"/>
+        <path d="M140 154v46"/>
+        <path d="M140 320v50"/>
+        <path d="M230 260h56"/>
+        <path d="M335 233V127H234"/>
+    </g>
+    <g class="flow-arrows">
+        <path d="M134 92l6 8 6-8"/>
+        <path d="M134 192l6 8 6-8"/>
+        <path d="M134 362l6 8 6-8"/>
+        <path d="M278 254l8 6-8 6"/>
+        <path d="M242 121l-8 6 8 6"/>
+    </g>
+    <g class="flow-shapes">
+        <rect x="40" y="6" width="200" height="48" rx="24"/>
+        <rect x="46" y="100" width="188" height="54" rx="3"/>
+        <path d="M140 200l90 60-90 60-90-60z"/>
+        <rect x="286" y="233" width="98" height="54" rx="3"/>
+        <rect x="46" y="370" width="188" height="54" rx="3" class="flow-final"/>
+    </g>
+    <g class="flow-text">
+        <text x="140" y="35">Something annoys us</text>
+        <text x="140" y="132">Build a small version</text>
+        <text x="140" y="255">Still using it</text>
+        <text x="140" y="274">a month later?</text>
+        <text x="335" y="265">The drawer</text>
+        <text x="140" y="402" class="flow-final-text">Ship it, write it up</text>
+        <text x="256" y="250" class="flow-label">no</text>
+        <text x="158" y="350" class="flow-label">yes</text>
+        <text x="342" y="182" class="flow-label" text-anchor="start">maybe</text>
+        <text x="342" y="198" class="flow-label" text-anchor="start">later</text>
+    </g>
+    <circle class="flow-dot" r="5"/>
+</svg>

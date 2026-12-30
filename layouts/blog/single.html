@@ -1,33 +1,26 @@
-{{ define "title" }}{{ .Title }} | {{ .Site.Title }}{{ end }}
-
 {{ define "main" }}
 <article>
     <div class="single-header">
         <h1>{{ .Title }}</h1>
         {{ with .Params.summary }}
-        <p class="blog-summary">{{ . }}</p>
+        <p class="single-summary">{{ . }}</p>
         {{ end }}
         <div class="single-meta">
-            <div>
-                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
-            </div>
-            <div>
-                {{ .ReadingTime }} min read
-            </div>
-            {{ with .Params.tags }}
-            <div>
-                {{ range . }}
-                <span class="tech-tag">{{ . }}</span>
-                {{ end }}
-            </div>
+            <span>{{ partial "post-meta.html" . }}</span>
+        </div>
+        {{ with .Params.tags }}
+        <div class="tech-grid">
+            {{ range . }}
+            <span class="tech-tag">{{ . }}</span>
             {{ end }}
         </div>
+        {{ end }}
     </div>
 
     <div class="single-content">
         {{ .Content }}
-        <div style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border-color);">
-            <a href="/blog/" class="back-link">← Back to Blog</a>
+        <div class="single-footer">
+            <a href="{{ "/blog/" | relURL }}" class="back-link">← All posts</a>
         </div>
     </div>
 </article>

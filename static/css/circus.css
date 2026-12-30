@@ -5,7 +5,7 @@
     /* Override main.css colors for circus theme - WCAG AA Compliant */
     --primary-color: #8B0000;           /* Deep red for high contrast */
     --secondary-color: #2F2F2F;         /* Dark gray for body text */
-    --accent-color: #B8860B;            /* Dark golden rod for links */
+    --accent-color: #7A5200;            /* Dark amber, readable on cream */
     --bg-color: #ffffff;                /* Pure white background */
     --light-gray: #FFF8DC;              /* Cornsilk for light areas */
     --border-color: #DAA520;            /* Golden rod for borders */
@@ -47,6 +47,7 @@
     /* Spotlight Colors */
     --spotlight-warm: rgba(255, 248, 220, 0.6);
     --spotlight-cool: rgba(240, 248, 255, 0.4);
+    --spotlight-cool: rgba(224, 240, 255, 0.4);
     --spotlight-center: rgba(255, 255, 255, 0.8);
 
     /* Animation Values */
@@ -318,7 +319,6 @@ nav::after {
 /* Logo with circus flair */
 .logo {
     color: var(--primary-color) !important;
-
     position: relative;
 }
 
@@ -800,6 +800,13 @@ nav::after {
 .blog-list-item:nth-child(even):hover::after {
     animation-duration: 4s;
     transform: scale(1.4);
+}
+
+/* No room for the tent beside the logo on small screens */
+@media (max-width: 1300px) {
+    .logo::before {
+        content: none;
+    }
 }
 
 /* Mobile optimization */

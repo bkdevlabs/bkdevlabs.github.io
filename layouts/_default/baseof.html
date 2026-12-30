@@ -3,74 +3,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ block "title" . }}{{ .Site.Title }}{{ end }}</title>
-    <meta name="description" content="{{ .Site.Params.description }}">
+    <title>{{ block "title" . }}{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Params.author }}{{ end }}{{ end }}</title>
+    {{ $description := or .Params.summary .Params.description .Site.Params.description }}
+    <meta name="description" content="{{ $description }}">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:site_name" content="{{ .Site.Params.author }}">
+    <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
+    <meta property="og:description" content="{{ $description }}">
+    <meta property="og:type" content="{{ if and .IsPage (eq .Section "blog") }}article{{ else }}website{{ end }}">
+    <meta property="og:url" content="{{ .Permalink }}">
     {{ $canonicalURL := or (.Param "canonicalURL") (.Param "canonicalUrl") (.Param "canonicalurl") (.Param "canonical_url") .Permalink }}
     <link rel="canonical" href="{{ $canonicalURL }}">
     <link rel="icon" type="image/svg+xml" href="{{ "assets/favicon.svg" | relURL }}">
-    
-    {{ block "styles" . }}
-    <link rel="stylesheet" href="{{ "css/main.css" | relURL }}">
-    {{ end }}
-    
-    <!-- Theme loading script (runs immediately to prevent flash) -->
+    <link rel="stylesheet" id="main-css" href="{{ "css/main.css" | relURL }}">
+
+    <!-- Apply the saved theme before first paint. theme-switcher.js takes over from here. -->
     <script>
-        (function() {
-            const getStoredTheme = () => {
-                try {
-                    const stored = localStorage.getItem('selectedTheme');
-                    if (stored && stored !== 'default') return stored;
-                    
-                    const cookieMatch = document.cookie.match(/theme=([^;]+)/);
-                    if (cookieMatch && cookieMatch[1] !== 'default') return cookieMatch[1];
-                } catch (e) {
-                    // Ignore errors
+        (function () {
+            var theme = null;
+            try {
+                theme = localStorage.getItem('selectedTheme');
+                if (!theme) {
+                    var cookie = document.cookie.match(/(?:^|; )theme=([^;]+)/);
+                    theme = cookie && cookie[1];
                 }
-                return null;
-            };
-            
-            const theme = getStoredTheme();
-            if (theme) {
-                document.documentElement.classList.add(`theme-${theme}`);
-                
-                // Load theme stylesheet immediately
-                const link = document.createElement('link');
-                link.rel = 'stylesheet';
-                link.href = `/css/${theme}.css`;
-                link.setAttribute('data-theme', theme);
-                document.head.appendChild(link);
-            }
+            } catch (e) { /* storage blocked: stay on the default theme */ }
+            var known = [{{ range $i, $t := .Site.Params.themes }}{{ if $i }}, {{ end }}{{ $t.id }}{{ end }}];
+            if (!theme || theme === 'default' || known.indexOf(theme) === -1) return;
+
+            document.documentElement.classList.add('theme-' + theme);
+            var link = document.createElement('link');
+            link.rel = 'stylesheet';
+            link.href = document.getElementById('main-css').href.replace('main.css', theme + '.css');
+            link.setAttribute('data-theme', theme);
+            document.head.appendChild(link);
         })();
     </script>
 </head>
 <body>
-    <!-- Theme Switcher -->
-    {{ partial "theme-switcher.html" . }}
-    
-    <!-- Environment Background -->
-    <div class="environment-container">
-        <!-- Primary environment elements -->
+    <!-- Scenery. Empty in the default theme; each theme paints its own. -->
+    <div class="environment-container" aria-hidden="true">
         <div class="environment-element"></div>
         <div class="environment-element"></div>
         <div class="environment-element"></div>
-        
-        <!-- Secondary environment elements -->
         <div class="environment-accent"></div>
         <div class="environment-accent"></div>
         <div class="environment-accent"></div>
     </div>
-    
+
     {{ partial "header.html" . }}
-    
+
     <main>
         {{ block "main" . }}{{ end }}
     </main>
-    
+
     {{ partial "footer.html" . }}
-    
-    {{ block "scripts" . }}
+
     <script src="{{ "js/main.js" | relURL }}"></script>
     <script src="{{ "js/theme-switcher.js" | relURL }}"></script>
-    {{ end }}
+    {{ block "scripts" . }}{{ end }}
 </body>
 </html>

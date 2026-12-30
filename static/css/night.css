@@ -10,6 +10,13 @@
     --bg-color: rgba(26, 27, 58, 0.95);
     --light-gray: rgba(44, 44, 84, 0.8);
     --border-color: rgba(100, 100, 120, 0.3);
+    --live-color: #6fdc8c;
+    --code-comment: #a3a3bd;
+    --code-keyword: #f2a6cf;
+    --code-string: #9be0ae;
+    --code-number: #f5c08a;
+    --code-name: #a9c7ff;
+    --on-primary-color: #1b1b3a;
     
     /* Night Environment Colors - More Classy and Muted */
     --night-deep-blue: #0A0B1E;
@@ -63,7 +70,7 @@
     --text-primary-night: rgba(245, 245, 245, 0.95);
     --text-secondary-night: rgba(200, 200, 220, 0.9);
     --text-accent-night: rgba(180, 180, 200, 0.8);
-    --text-muted-night: rgba(160, 160, 180, 0.7);
+    --text-muted-night: rgba(180, 180, 200, 0.85);
     
     /* Size Variables */
     --moon-size: 85px;
@@ -396,10 +403,6 @@ p {
     color: var(--text-secondary-night);
 }
 
-.about-text {
-    color: var(--text-secondary-night);
-}
-
 .value-item p {
     color: var(--text-accent-night);
 }
@@ -438,23 +441,13 @@ nav {
 /* =========================
    Products Section - Night Theme
    ========================= */
-.products-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: var(--spacing-xxxl);
-}
-
 .product-card {
-    text-align: center;
-    padding: 3rem 2rem;
     background: linear-gradient(135deg, 
         var(--card-night-dark) 0%,
         var(--card-night-medium) 50%,
         var(--card-night-light) 100%
     );
     border: 1px solid var(--card-border-night);
-    border-radius: var(--radius-md);
-    transition: all 0.3s ease;
     backdrop-filter: blur(5px);
     box-shadow: 
         0 4px 20px var(--card-shadow-night),
@@ -490,10 +483,7 @@ nav {
 }
 
 .product-card h3 {
-    font-size: 1.25rem;
-    margin-bottom: var(--spacing-xl);
     color: var(--card-text-light) !important;
-    font-weight: var(--font-weight-medium);
     text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
 }
 
@@ -511,48 +501,13 @@ nav {
 }
 
 /* Night-themed product icons */
-.product-icon {
-    width: 60px;
-    height: 60px;
-    margin: 0 auto var(--spacing-xl);
-    background: linear-gradient(135deg, 
-        var(--card-accent-night) 0%,
-        var(--card-accent-night-bright) 100%
-    );
-    border-radius: 50%;
-    box-shadow: 
-        0 4px 15px var(--card-shadow-night-hover),
-        inset 0 2px 4px rgba(255, 255, 255, 0.1);
-    position: relative;
-}
-
-.product-icon::before {
-    content: '';
-    position: absolute;
-    top: 15%;
-    left: 15%;
-    width: 70%;
-    height: 70%;
-    background: radial-gradient(circle, 
-        rgba(255, 255, 255, 0.2) 0%,
-        transparent 70%
-    );
-    border-radius: 50%;
-}
-
 .product-icon-svg {
-    width: 60px;
-    height: 60px;
-    display: block;
-    margin: 0 auto var(--spacing-xl);
-    filter: drop-shadow(0 2px 8px var(--card-shadow-night-hover)) 
-            brightness(0.9) contrast(1.1);
+    filter: drop-shadow(0 2px 8px var(--card-shadow-night-hover));
 }
 
 /* Work and Blog Items - Night Theme */
 .work-item {
     border: 1px solid var(--card-border-night);
-    padding: var(--spacing-xxl);
     transition: all 0.3s ease;
     cursor: pointer;
     background: linear-gradient(135deg, 
@@ -588,7 +543,6 @@ nav {
 
 .blog-list-item {
     border-bottom: 1px solid var(--nav-border-night);
-    padding: var(--spacing-xxl);
     transition: all 0.3s ease;
     background: linear-gradient(135deg, 
         rgba(26, 27, 58, 0.8) 0%,
@@ -640,9 +594,6 @@ nav {
 
 /* Search Box - Night Theme */
 .search-input {
-    width: 100%;
-    padding: var(--spacing-lg) var(--spacing-xl);
-    font-size: var(--font-size-base);
     border: 1px solid var(--card-border-night);
     border-radius: var(--radius-sm);
     background: linear-gradient(135deg, 
@@ -674,14 +625,6 @@ a {
 
 a:hover {
     color: var(--text-accent-night);
-}
-
-.view-all-link {
-    color: var(--text-primary-night) !important;
-}
-
-.view-all-link:hover {
-    color: var(--text-accent-night) !important;
 }
 
 .back-link {

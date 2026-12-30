@@ -1,10 +1,12 @@
 <nav>
     <div class="nav-container">
-        <a href="{{ .Site.BaseURL }}" class="logo">BKDevLabs</a>
+        <a href="{{ "/" | relURL }}" class="logo">BK<span class="logo-light">DevLabs</span></a>
+        {{ $current := .RelPermalink }}
         <ul class="nav-links">
             {{ range .Site.Menus.main }}
-            <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+            <li><a href="{{ .URL | relURL }}"{{ if hasPrefix $current (.URL | relURL) }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
             {{ end }}
         </ul>
+        {{ partial "theme-switcher.html" . }}
     </div>
 </nav>

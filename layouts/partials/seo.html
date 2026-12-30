@@ -1,7 +1,7 @@
 {{- /* Titles, descriptions, share cards and structured data.
        Per page, set in front matter: seo_title, seo_description, canonicalUrl, image, image_alt. */ -}}
 {{- $site := .Site.Params -}}
-{{- $title := .Params.seo_title | default .Title -}}
+{{- $title := cond (eq .Kind "404") "Page not found" (.Params.seo_title | default .Title) -}}
 {{- $shareTitle := cond .IsHome .Site.Title $title -}}
 {{- $description := or .Params.seo_description .Description .RawSummary $site.description -}}
 {{- $canonical := or .Params.canonicalUrl .Params.canonical_url .Permalink -}}
@@ -11,10 +11,14 @@
 {{- $dateFormat := "2006-01-02T15:04:05Z07:00" -}}
 <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $title }} | {{ $site.author }}{{ end }}</title>
 <meta name="description" content="{{ $description }}">
-<meta name="author" content="{{ $site.founder }}">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#ffffff">
+<meta name="author" content="{{ $site.founder }}">
+{{ if eq .Kind "404" }}
+<meta name="robots" content="noindex">
+{{ else }}
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="{{ $canonical }}">
+{{ end }}
 
 <meta property="og:site_name" content="{{ $site.author }}">
 <meta property="og:locale" content="en_US">

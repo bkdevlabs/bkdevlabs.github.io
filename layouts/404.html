@@ -1,0 +1,39 @@
+{{ define "main" }}
+<section class="hero">
+    <div class="hero-content">
+        <h1>This page isn't on the chart.</h1>
+        <p>The link may be old, or the address may have a typo in it. Everything else is still where it was.</p>
+        <div class="button-row">
+            <a href="{{ "/" | relURL }}" class="project-link">Go home</a>
+            <a href="{{ "/products/" | relURL }}" class="project-link secondary">See the products</a>
+            <a href="{{ "/blog/" | relURL }}" class="project-link secondary">Read the blog</a>
+        </div>
+    </div>
+    <svg class="hero-flowchart" viewBox="0 0 390 320" role="img" aria-label="A flowchart. You followed a link. Is there a page? No: you are here.">
+        <g class="flow-lines">
+            <path d="M140 54v46"/>
+            <path d="M140 220v46"/>
+            <path d="M230 160h56"/>
+        </g>
+        <g class="flow-arrows">
+            <path d="M134 92l6 8 6-8"/>
+            <path d="M134 258l6 8 6-8"/>
+            <path d="M278 154l8 6-8 6"/>
+        </g>
+        <g class="flow-shapes">
+            <rect x="40" y="6" width="200" height="48" rx="24"/>
+            <path d="M140 100l90 60-90 60-90-60z"/>
+            <rect x="286" y="133" width="98" height="54" rx="3"/>
+            <rect x="46" y="266" width="188" height="48" rx="3" class="flow-final"/>
+        </g>
+        <g class="flow-text">
+            <text x="140" y="35">You followed a link</text>
+            <text x="140" y="165">Is there a page?</text>
+            <text x="335" y="165">Carry on</text>
+            <text x="140" y="295" class="flow-final-text">You are here</text>
+            <text x="256" y="150" class="flow-label">yes</text>
+            <text x="158" y="247" class="flow-label">no</text>
+        </g>
+    </svg>
+</section>
+{{ end }}
